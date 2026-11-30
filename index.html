@@ -980,6 +980,73 @@
      Key format: "YYYY-MM-DD"
      ════════════════════════════════════════════════════════════════ */
   const DROPS = {
+  "2026-11-30": {
+      intro: "Monday's three: AWS just made AI agents a built-in feature of everyday work tools, re:Invent's exhibitor floor reveals an industry that cares more about trust than new tricks, and Gallup finds that managers \u2014 not software \u2014 determine whether AI adoption actually sticks. Tonight's homework: the year is almost over, so let AI help you take a clear-eyed look at your finances before January hits.",
+      trends: [
+        {
+          title: "AI agents just arrived in the tools you already use",
+          body: "AWS kicked off re:Invent 2026 by adding AI agent features to Amazon Quick, its workplace productivity suite. <em>Agents can now update spreadsheet data, reorganize slide decks, and work proactively across connected apps</em> \u2014 all inside the same tools employees already open every day. This follows similar moves by Microsoft and Google earlier this year. The pattern is clear: AI agents are becoming built-in features, not separate products you have to adopt.",
+          slants: {
+            strategy: "The strategic question isn't whether to adopt AI agents \u2014 it's which platform's agent ecosystem your organization bets on.",
+            leaders: "Your teams will start seeing agent features appear in tools they already use \u2014 get ahead of the questions by understanding what's coming and setting expectations.",
+            operations: "Agents that live inside your spreadsheets and docs mean fewer manual handoffs between systems \u2014 start identifying which recurring updates could run on autopilot.",
+            pm: "Project status updates, resource tracking, and slide prep are exactly the kinds of tasks these agents are built for \u2014 test one on a low-stakes deliverable this week.",
+            admin: "The tools you use daily are about to offer to do more of the routine work for you \u2014 learning how to direct them well is the skill that keeps you ahead."
+          },
+          challenge: {
+            steps: [
+              "Pick one recurring task you do in a spreadsheet or document every week \u2014 a status update, a data pull, a summary.",
+              "Open your company-approved AI tool and paste a description of that task. Add this prompt: <em>\"Break this task into steps. Which steps could an AI agent handle without my input, and which need my judgment? Be specific.\"</em>",
+              "Review the response and highlight the steps where your judgment is genuinely needed versus where you're just moving data.",
+              "Share your split in the group \u2014 which step surprised you most?"
+            ]
+          }
+        },
+        {
+          title: "The AI industry's biggest conference just shifted its focus from features to trust",
+          body: "At AWS re:Invent 2026, <em>12 of 15 exhibitors reviewed by analysts are pitching AI agent trust, governance, observability, or cost management</em> \u2014 not new capabilities. The industry's center of gravity has moved from \"what can agents do?\" to \"how do we run them responsibly?\" That shift matters: it means the foundations for safe, manageable AI adoption are being built right now.",
+          slants: {
+            strategy: "When an entire vendor ecosystem pivots to trust and governance, that's your signal to build those requirements into your AI strategy now \u2014 not after the first incident.",
+            leaders: "The teams asking \"how do we govern AI agents?\" are further along than the teams still asking \"should we use them?\" \u2014 make sure yours is asking the right question.",
+            operations: "Observability and cost management for AI agents are becoming standard features, which means you can start setting the same performance expectations for agents that you set for any other system.",
+            pm: "Agent governance will need owners, policies, and review cycles \u2014 the project management discipline to stand that up is a gap most organizations haven't filled yet.",
+            admin: "When new AI tools arrive at your organization, you're likely the first person who'll need to understand the access controls \u2014 that makes you an early authority on how agents get used."
+          },
+          challenge: {
+            steps: [
+              "Think about one AI tool or feature your team currently uses (Copilot, Gemini, an internal chatbot \u2014 whatever is approved).",
+              "Open a note and answer these three questions: <em>\"Who decides what this tool can access? Who reviews what it produces? What happens if it gives a wrong answer?\"</em>",
+              "If you can't answer all three confidently, write down who in your organization would know.",
+              "Share your answers (or your gaps) in the group \u2014 you'll likely find others have the same blind spots."
+            ]
+          }
+        },
+        {
+          title: "Managers hold the key to whether AI adoption actually works",
+          body: "Gallup's latest research on AI and workplace culture finds that managers \"play a decisive role\" in whether AI improves or erodes how teams work together. Employees whose managers actively support AI use report <em>improved workplace culture at significantly higher rates</em>. Yet 50% of CHROs surveyed say they are not confident in their managers' ability to guide AI use \u2014 and training alone won't close that gap.",
+          slants: {
+            strategy: "AI adoption is a people strategy as much as a technology strategy \u2014 the organizations that invest in manager readiness will see the returns first.",
+            leaders: "Your team takes its cues from you. Trying one AI tool yourself this week and sharing what you learned sends a stronger signal than any training mandate.",
+            operations: "If your team's adoption is uneven, look at how managers are supporting it \u2014 the tool is rarely the bottleneck.",
+            pm: "When you champion AI on a project and show the team what good use looks like, you're doing the adoption work that no policy can replace.",
+            admin: "You often see which tools people actually use and which ones collect dust \u2014 that perspective makes you a valuable voice in conversations about what's working."
+          },
+          challenge: {
+            steps: [
+              "Think of one team or group you work with where AI adoption has gone well, and one where it hasn't.",
+              "For each, jot down how the manager or team lead talks about AI: do they encourage it, ignore it, or seem skeptical?",
+              "Open your company-approved AI tool and try this prompt: <em>\"I manage a team that's hesitant about using AI. Give me three low-pressure ways to model AI use this week without mandating it.\"</em>",
+              "Pick one suggestion that feels doable and share your plan in the group."
+            ]
+          }
+        }
+      ],
+      homework: {
+        title: "The year is almost over. Tonight, let AI help you see where your money actually went.",
+        body: "No spreadsheets required \u2014 just an honest look at your year with a free AI tool (ChatGPT, Claude, Gemini, or Perplexity). Try this:",
+        prompt: "\"I want to do a quick end-of-year financial check-in. Ask me five questions about my spending, saving, and financial goals this year \u2014 then organize my answers into three categories: what went well, what surprised me, and what I'd change for next year. Rank your suggestions by impact, biggest first.\"<br><br>That last instruction \u2014 <em>rank by impact</em> \u2014 is a simple prompting move that turns a generic list into a prioritized action plan. Use it anytime you want AI to help you decide what matters most."
+      }
+    },
   "2026-11-29": {
       intro: "Sunday's three: China's AI micro-drama experiment shows that when production gets cheap, the real value shifts to the people who curate best. Black Friday data confirms AI is already reshaping how customers find, compare, and buy, and every customer-facing operation should take note. And this week's analysis of AI infrastructure decisions makes clear that the most consequential choices aren't technical. They're strategic, and they need people who understand the business. Tonight's homework: winter is almost here, so let AI help you design a season of small comforts and cozy rituals.",
       trends: [

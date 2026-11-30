@@ -12059,5 +12059,75 @@
       "body": "The colder months are almost here, and they're a perfect excuse to slow down and get intentional about comfort. The Danish concept of <em>hygge</em> (roughly: the art of creating warmth and contentment through simple pleasures) is really just planning for coziness. AI is surprisingly good at turning vague vibes into concrete plans. Open ChatGPT, Claude, Gemini, or Perplexity (all free) and try this:",
       "prompt": "\"I want to make this winter feel intentional and cozy. Here's what I'm working with: I live in [describe your climate: snowy, rainy, mild, etc.]. My budget for comfort upgrades is [low/medium/high or a dollar amount]. I enjoy [list a few things: reading, cooking, candles, baths, board games, walks, baking, crafting, etc.] and I live with [alone, partner, kids, roommates, pets, whatever applies]. Design me a 'winter comfort plan' with three parts: (1) five small daily rituals I can start this week that cost little or nothing, (2) three weekend projects or activities that make the season feel special, and (3) one signature winter tradition I could start this year and repeat every year. For each suggestion, explain why it works and how to get started.\"<br><br>The technique here is <em>brainstorm-then-filter</em>. You gave AI a broad creative prompt ('design a whole season of comfort'), then constrained it with your real life: climate, budget, preferences, household. This generates a wide set of ideas first, then the constraints act as a natural filter. Use this anytime you want creative breadth without irrelevant results: ask big, then narrow with specifics."
     }
+  },
+  "2026-11-30": {
+    "intro": "Monday's three: AWS just made AI agents a built-in feature of everyday work tools, re:Invent's exhibitor floor reveals an industry that cares more about trust than new tricks, and Gallup finds that managers — not software — determine whether AI adoption actually sticks. Tonight's homework: the year is almost over, so let AI help you take a clear-eyed look at your finances before January hits.",
+    "trends": [
+      {
+        "title": "AI agents just arrived in the tools you already use",
+        "source_url": "https://www.aboutamazon.com/news/aws/amazon-quick-suite-agentic-ai-aws-work",
+        "body": "AWS kicked off re:Invent 2026 by adding AI agent features to Amazon Quick, its workplace productivity suite. <em>Agents can now update spreadsheet data, reorganize slide decks, and work proactively across connected apps</em> — all inside the same tools employees already open every day. This follows similar moves by Microsoft and Google earlier this year. The pattern is clear: AI agents are becoming built-in features, not separate products you have to adopt.",
+        "slants": {
+          "strategy": "The strategic question isn't whether to adopt AI agents — it's which platform's agent ecosystem your organization bets on.",
+          "leaders": "Your teams will start seeing agent features appear in tools they already use — get ahead of the questions by understanding what's coming and setting expectations.",
+          "operations": "Agents that live inside your spreadsheets and docs mean fewer manual handoffs between systems — start identifying which recurring updates could run on autopilot.",
+          "pm": "Project status updates, resource tracking, and slide prep are exactly the kinds of tasks these agents are built for — test one on a low-stakes deliverable this week.",
+          "admin": "The tools you use daily are about to offer to do more of the routine work for you — learning how to direct them well is the skill that keeps you ahead."
+        },
+        "challenge": {
+          "steps": [
+            "Pick one recurring task you do in a spreadsheet or document every week — a status update, a data pull, a summary.",
+            "Open your company-approved AI tool and paste a description of that task. Add this prompt: <em>\"Break this task into steps. Which steps could an AI agent handle without my input, and which need my judgment? Be specific.\"</em>",
+            "Review the response and highlight the steps where your judgment is genuinely needed versus where you're just moving data.",
+            "Share your split in the group — which step surprised you most?"
+          ]
+        }
+      },
+      {
+        "title": "The AI industry's biggest conference just shifted its focus from features to trust",
+        "source_url": "https://techstrong.ai/features/reinvent-2026-welcome-to-the-agent-trust-show/",
+        "body": "At AWS re:Invent 2026, <em>12 of 15 exhibitors reviewed by analysts are pitching AI agent trust, governance, observability, or cost management</em> — not new capabilities. The industry's center of gravity has moved from \"what can agents do?\" to \"how do we run them responsibly?\" That shift matters: it means the foundations for safe, manageable AI adoption are being built right now.",
+        "slants": {
+          "strategy": "When an entire vendor ecosystem pivots to trust and governance, that's your signal to build those requirements into your AI strategy now — not after the first incident.",
+          "leaders": "The teams asking \"how do we govern AI agents?\" are further along than the teams still asking \"should we use them?\" — make sure yours is asking the right question.",
+          "operations": "Observability and cost management for AI agents are becoming standard features, which means you can start setting the same performance expectations for agents that you set for any other system.",
+          "pm": "Agent governance will need owners, policies, and review cycles — the project management discipline to stand that up is a gap most organizations haven't filled yet.",
+          "admin": "When new AI tools arrive at your organization, you're likely the first person who'll need to understand the access controls — that makes you an early authority on how agents get used."
+        },
+        "challenge": {
+          "steps": [
+            "Think about one AI tool or feature your team currently uses (Copilot, Gemini, an internal chatbot — whatever is approved).",
+            "Open a note and answer these three questions: <em>\"Who decides what this tool can access? Who reviews what it produces? What happens if it gives a wrong answer?\"</em>",
+            "If you can't answer all three confidently, write down who in your organization would know.",
+            "Share your answers (or your gaps) in the group — you'll likely find others have the same blind spots."
+          ]
+        }
+      },
+      {
+        "title": "Managers hold the key to whether AI adoption actually works",
+        "source_url": "https://www.gallup.com/workplace/712976/ai-effect-workplace-culture.aspx",
+        "body": "Gallup's latest research on AI and workplace culture finds that managers \"play a decisive role\" in whether AI improves or erodes how teams work together. Employees whose managers actively support AI use report <em>improved workplace culture at significantly higher rates</em>. Yet 50% of CHROs surveyed say they are not confident in their managers' ability to guide AI use — and training alone won't close that gap.",
+        "slants": {
+          "strategy": "AI adoption is a people strategy as much as a technology strategy — the organizations that invest in manager readiness will see the returns first.",
+          "leaders": "Your team takes its cues from you. Trying one AI tool yourself this week and sharing what you learned sends a stronger signal than any training mandate.",
+          "operations": "If your team's adoption is uneven, look at how managers are supporting it — the tool is rarely the bottleneck.",
+          "pm": "When you champion AI on a project and show the team what good use looks like, you're doing the adoption work that no policy can replace.",
+          "admin": "You often see which tools people actually use and which ones collect dust — that perspective makes you a valuable voice in conversations about what's working."
+        },
+        "challenge": {
+          "steps": [
+            "Think of one team or group you work with where AI adoption has gone well, and one where it hasn't.",
+            "For each, jot down how the manager or team lead talks about AI: do they encourage it, ignore it, or seem skeptical?",
+            "Open your company-approved AI tool and try this prompt: <em>\"I manage a team that's hesitant about using AI. Give me three low-pressure ways to model AI use this week without mandating it.\"</em>",
+            "Pick one suggestion that feels doable and share your plan in the group."
+          ]
+        }
+      }
+    ],
+    "homework": {
+      "title": "The year is almost over. Tonight, let AI help you see where your money actually went.",
+      "body": "No spreadsheets required — just an honest look at your year with a free AI tool (ChatGPT, Claude, Gemini, or Perplexity). Try this:",
+      "prompt": "\"I want to do a quick end-of-year financial check-in. Ask me five questions about my spending, saving, and financial goals this year — then organize my answers into three categories: what went well, what surprised me, and what I'd change for next year. Rank your suggestions by impact, biggest first.\"<br><br>That last instruction — <em>rank by impact</em> — is a simple prompting move that turns a generic list into a prioritized action plan. Use it anytime you want AI to help you decide what matters most."
+    }
   }
 }
