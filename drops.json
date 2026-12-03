@@ -12272,5 +12272,76 @@
       "body": "This one's just for you: use any free AI tool (ChatGPT, Claude, Gemini, or Perplexity) to plan a low-key weekend trip, and learn a prompting trick that makes AI way more useful — getting it to ask you questions before it gives answers.",
       "prompt": "I want to plan a low-key weekend getaway within 3 hours of my city. Before you suggest anything, ask me questions one at a time about my budget, who's coming, and what kind of pace I like."
     }
+  },
+  "2026-12-03": {
+    "intro": "Three things worth knowing today — and each one makes the case that your human skills matter more than ever.",
+    "trends": [
+      {
+        "title": "Most companies invest in AI tools but skip the culture change that makes them stick",
+        "source_url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/01/ai-adoption-takes-a-culture-of-change-not-just-training/",
+        "body": "An IDC survey of 5,204 business leaders across 24 markets found that <em>only 20% of organizations have a skilling strategy that actually matches their AI rollout</em>. Another 34% have a plan but can't execute it consistently. The companies seeing real adoption aren't running more training sessions — they're building peer communities and champion networks. Black & Veatch hit 98% Copilot adoption by investing in culture, not courses.",
+        "slants": {
+          "strategy": "If your AI strategy stops at licenses and training calendars, it's a plan on paper — not a plan in practice.",
+          "leaders": "The highest-impact move you can make right now is naming AI champions on your team and giving them time and cover to lead by example.",
+          "operations": "The teams with the highest adoption aren't the ones with the most training hours — they're the ones with the strongest peer support.",
+          "pm": "An AI rollout is a change management project. If your project plan doesn't include culture, it's missing the critical path.",
+          "admin": "You already know who the early adopters are on your floor. That informal network is exactly what makes adoption stick."
+        },
+        "challenge": {
+          "steps": [
+            "Think about one team or group you work with that's been slow to adopt AI tools. Identify one person on that team who's already curious.",
+            "Open your company-approved AI tool and paste this prompt: <em>\"I want to start an informal AI learning circle at work. Give me a one-page plan for a 30-minute weekly session — including a first meeting agenda, three icebreaker questions, and a template for sharing wins. Keep it casual and low-pressure.\"</em>",
+            "Review the plan and adjust it to fit your team's style and schedule.",
+            "Share your learning-circle plan in the group — and tag someone you'd want to co-lead it with."
+          ]
+        }
+      },
+      {
+        "title": "The smartest hiring move right now: prioritize judgment over AI tool skills",
+        "source_url": "https://casrai.org/news/lumina-gallup-survey-employers-human-skills-over-ai-tools-2026",
+        "body": "A Lumina Foundation–Gallup survey of U.S. employers hiring entry-level workers found that <em>communication — not AI proficiency — is still the most valued skill</em>. Only 30% of employers rated AI tool skills as \"very important.\" And 34% said AI had actually increased entry-level hiring at their organization, compared to just 23% who said it decreased.",
+        "slants": {
+          "strategy": "When building your team's capability roadmap, weight communication and critical thinking above AI tool proficiency — the tools change fast, but judgment compounds.",
+          "leaders": "When you're hiring, look for people who ask sharp questions and think critically. AI tools can be learned in weeks; judgment takes years to build.",
+          "operations": "Build your ops bench around people who know which questions to ask — you can teach anyone a tool, but you can't shortcut the instinct for what matters.",
+          "pm": "When you're staffing a project, the people who define success clearly and hold the team to it will outperform the ones who just know the tools.",
+          "admin": "The people on your team with the strongest communication instincts and context awareness are the ones to develop and retain — AI can't replicate what they do."
+        },
+        "challenge": {
+          "steps": [
+            "Open a blank document or note.",
+            "List your top 5 professional skills — the things colleagues rely on you for most.",
+            "Open your company-approved AI tool and paste this prompt: <em>\"Here are my top 5 skills: [paste your list]. For each one, tell me whether AI makes this skill more valuable, less valuable, or about the same over the next 2 years — and explain why. Be specific and honest.\"</em>",
+            "Read the response and highlight the skill where AI makes you more valuable, not less.",
+            "Share that one skill in the group — the one where AI actually raises the bar on what you do."
+          ]
+        }
+      },
+      {
+        "title": "Companies adopting AI are growing their teams, not shrinking them",
+        "source_url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html",
+        "body": "The OECD's 2026 AI survey of over 8,000 employers across 13 countries found something the fear-driven headlines missed: <em>among AI-adopting companies, 39% grew their workforce while only 11% reduced it</em>. AI adopters were no more likely to cut jobs than non-adopters. The shift is in what the work looks like — not whether it exists.",
+        "slants": {
+          "strategy": "Use this data to reframe your workforce planning: the question isn't where to cut headcount — it's where to redesign roles so your teams capture more value.",
+          "leaders": "Share this data with your teams. When people stop fearing replacement, they start experimenting — and that's where the real productivity gains come from.",
+          "operations": "AI is adding capacity to teams, not subtracting people. Build your hiring plans around directing AI well, not replacing the people who do.",
+          "pm": "Staffing models are changing shape, but the OECD data says they're growing. When you plan next quarter's headcount, factor in AI as an amplifier, not a substitute.",
+          "admin": "When you're building or developing your team, lean into this: the organizations adopting AI fastest are the ones hiring more people, not fewer."
+        },
+        "challenge": {
+          "steps": [
+            "Think of one AI headline you've seen recently that made you uneasy about the future of work.",
+            "Open your company-approved AI tool and paste this prompt: <em>\"I read a headline that said [describe the headline]. Help me fact-check this. What does the latest data from credible sources like the OECD, Gallup, or McKinsey actually say about AI's impact on employment? Give me 3 data points and explain the nuance behind each one.\"</em>",
+            "Compare what AI found with what the headline implied. Notice the gap between narrative and evidence.",
+            "Share one fact-check finding in the group — the one that most changed how you think about AI and jobs."
+          ]
+        }
+      }
+    ],
+    "homework": {
+      "title": "Tonight, let AI help you lock down your digital life before the new year.",
+      "body": "December is peak season for phishing and account breaches. Use your free AI tool of choice (ChatGPT, Claude, Gemini, or Perplexity) to run a quick personal security checkup:",
+      "prompt": "\"I want to improve my personal digital security but I don't know where to start. Walk me through it step by step — do one thing at a time, explain why it matters, and check in with me before moving to the next step. Start with whatever will make the biggest difference.\"<br><br>That pattern — <em>one step at a time, check in before moving on</em> — keeps AI from overwhelming you with a wall of information. It works anytime a topic feels big and you want to learn as you go."
+    }
   }
 }
