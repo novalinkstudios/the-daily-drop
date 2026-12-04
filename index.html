@@ -980,6 +980,73 @@
      Key format: "YYYY-MM-DD"
      ════════════════════════════════════════════════════════════════ */
   const DROPS = {
+  "2026-12-04": {
+      intro: "Friday's three: AWS shipped a way to prove \u2014 with math, not just testing \u2014 that AI agents won't break your rules. A bipartisan task force finds that nearly half of U.S. workers use AI but it barely touches 6% of actual work hours \u2014 the gap between experimentation and integration is where strategy lives. And Forrester predicts that for every AI agent your organization officially deploys, employees will quietly build ten more on their own. Tonight's homework: there's someone you've been meaning to write to \u2014 let AI help you draft a message that actually sounds like you.",
+      trends: [
+        {
+          title: "AWS Greenlight makes AI agent trust provable, not just promised",
+          body: "AWS launched Greenlight, a service that uses <em>automated mathematical reasoning to verify AI agents can never violate your organization's rules</em>. You write policies in plain language; Greenlight converts them to formal logic and proves compliance before the agent acts. It defaults to deny-all and flags conflicting rules automatically. Early adopter LoanLogics reports cutting the time from a policy change to a production-ready rule by 95%.",
+          slants: {
+            strategy: "When trust moves from 'we tested it' to 'we proved it,' the case for deploying AI agents in high-stakes workflows gets dramatically easier to make.",
+            leaders: "Your team can now point to mathematical proof when stakeholders ask how they know an agent won't go off-script \u2014 that changes the approval conversation.",
+            operations: "Default-deny plus automated conflict detection means your compliance requirements can live outside the agent's reasoning loop, where they belong.",
+            pm: "Agent guardrails just became a configuration step, not an open-ended risk conversation \u2014 build them into your project rollout checklist.",
+            admin: "Writing rules in plain language that the system enforces automatically means your knowledge of how things actually work becomes a direct input to AI governance."
+          },
+          challenge: {
+            steps: [
+              "Pick one process you manage where an AI agent could save time but trust is the sticking point \u2014 an approval workflow, a data update, a recurring report.",
+              "Open your company-approved AI tool and add this prompt: <em>\"I want to deploy an AI agent to help with [describe your process]. List the five most important rules this agent must never break \u2014 data access limits, approval thresholds, communication boundaries, accuracy requirements, and anything else that matters. Write each rule as a simple if/then policy statement.\"</em>",
+              "Review the rules and add any it missed that you know from experience.",
+              "Share your top rule \u2014 the one that would make or break trust in this agent \u2014 in the group."
+            ]
+          }
+        },
+        {
+          title: "AI adoption is everywhere \u2014 but deep integration barely exists yet",
+          body: "The SCSP\u2013NVIDIA Task Force on AI and the Future of Work just released its final report, <em>Realizing AI's Promise for All Americans</em>. The finding that matters most: roughly 45% of U.S. workers now use generative AI, but it touches only about 6% of actual work hours. Adoption is broad but shallow. The task force found no evidence of mass AI-driven job losses, but flagged that entry-level roles in AI-exposed fields may be quietly shrinking \u2014 which matters for anyone building a talent pipeline.",
+          slants: {
+            strategy: "The gap between 45% using AI and 6% of hours affected is your strategy opportunity \u2014 the organizations that close it first will set the pace.",
+            leaders: "Your team is probably experimenting with AI but not yet integrating it into how work actually flows. Ask where they're stuck \u2014 the answer is usually process design, not tool access.",
+            operations: "If AI is only touching 6% of work hours, most of your workflows haven't been redesigned yet \u2014 the biggest efficiency gains are still ahead.",
+            pm: "Track AI usage on your projects not just by who has access, but by how many hours of real work it's actually changing \u2014 that's the metric that reveals where you are.",
+            admin: "You see which tools people open daily and which ones they forget about \u2014 that insight is exactly what leaders need to tell real adoption from performative adoption."
+          },
+          challenge: {
+            steps: [
+              "Think about your own AI use this past week. Estimate honestly: how many hours of your actual work did AI meaningfully help with?",
+              "Open your company-approved AI tool and try this prompt: <em>\"Here's what I did at work this week: [list your 3\u20135 biggest tasks]. For each one, tell me specifically how AI could have saved me time or improved my output \u2014 be concrete, not generic. Then estimate what percentage of my total work week AI could realistically assist with today.\"</em>",
+              "Compare AI's estimate with your own. Notice the gap between what's possible and what you're actually doing.",
+              "Share your biggest untapped opportunity \u2014 the task where AI could help most but you haven't tried yet \u2014 in the group."
+            ]
+          }
+        },
+        {
+          title: "Shadow AI agents are showing you where your teams want to automate most",
+          body: "Forrester's 2027 enterprise predictions estimate that <em>one in three large enterprises will discover at least 10 employee-built shadow AI agents for every officially sanctioned one</em>. And only 42% of AI decision-makers say governance is part of their AI strategy. The issue isn't that people are ignoring AI \u2014 it's that they're adopting it faster than organizations can track.",
+          slants: {
+            strategy: "Shadow agents are a signal of demand, not disobedience \u2014 the strategic move is to make the official path easier than the workaround.",
+            leaders: "If your team is building their own AI automations, that's initiative worth channeling. Bring them inside the governance tent instead of shutting them down.",
+            operations: "An unknown number of agents touching unknown data is an operational blind spot. Start with an inventory: what's running, who built it, and what data does it access?",
+            pm: "Every unofficial agent represents a process someone thought was worth automating \u2014 those are your best leads for where official AI projects would get immediate traction.",
+            admin: "You're often the first to notice when someone sets up a new tool or workflow \u2014 that visibility makes you an early-warning system and a valuable voice in AI governance."
+          },
+          challenge: {
+            steps: [
+              "Think about your own team. Have you or anyone you know set up an AI automation, bot, or recurring prompt that isn't officially tracked?",
+              "Open your company-approved AI tool and try this prompt: <em>\"Help me create a simple AI inventory template for my team. Include columns for: tool name, what it does, who set it up, what data it accesses, and whether it's officially approved. Keep it simple enough to fill out in 10 minutes.\"</em>",
+              "Fill out your own inventory as a first draft \u2014 be honest about the unofficial tools too.",
+              "Share the blank template in the group and invite others to try it. The patterns across the team will be more revealing than any single answer."
+            ]
+          }
+        }
+      ],
+      homework: {
+        title: "There's someone you've been meaning to write to. Tonight, let AI help you say it in your own voice.",
+        body: "The hardest part of writing to someone you care about isn't what to say \u2014 it's making it sound like you, not a robot. Tonight, try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+        prompt: "\"I need to write a personal message to [describe who \u2014 a friend you haven't talked to in a while, a family member, a mentor, a former colleague]. Here's a sample of how I actually write \u2014 this is a real message I sent recently: [paste a casual text, email, or note you wrote to someone you're comfortable with]. Using my voice and style \u2014 not yours \u2014 help me draft a short, warm message. Match my tone, my sentence length, and the way I naturally express things. If you're unsure about something, ask me first.\"<br><br>That technique \u2014 <em>giving AI a sample of your real writing so it matches your voice</em> \u2014 is called style extraction. It's one of the most useful prompting skills you can learn. It works for any writing task: cover letters, thank-you notes, LinkedIn posts, even difficult emails. The more samples you provide, the more the result sounds like you \u2014 not like AI."
+      }
+    },
   "2026-12-03": {
       intro: "Three things worth knowing today \u2014 and each one makes the case that your human skills matter more than ever.",
       trends: [
