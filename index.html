@@ -980,6 +980,74 @@
      Key format: "YYYY-MM-DD"
      ════════════════════════════════════════════════════════════════ */
   const DROPS = {
+  "2026-12-05": {
+      intro: "Saturday's three: eight of the world's biggest tech companies just issued a rare joint statement \u2014 and it reveals how AI is compressing the timeline on decisions organizations have been putting off. Google Meet now turns your meetings into short AI video recaps, another sign that AI is becoming a feature built into tools you already use. And a cloud price war is heating up, which means the real barrier to AI value is shifting from budget to skill. Tonight's homework: it's December and your kitchen is calling \u2014 let AI walk you through baking something new this weekend.",
+      trends: [
+        {
+          title: "Eight tech giants agree on something \u2014 and it's worth paying attention to",
+          body: "Apple, Google, Microsoft, Anthropic, OpenAI, Amazon, Cloudflare, and Oracle issued a joint statement this week urging organizations to accelerate their shift to quantum-resistant encryption. The trigger: an NSA advisory citing <em>undisclosed AI-driven discoveries that are compressing the timeline on encryption migration</em>. The specifics are technical, but the strategic signal is clear: AI isn't just changing workflows. It's accelerating the pace at which foundational technology assumptions expire, and organizations treating infrastructure transitions as \"eventually\" projects are running out of runway.",
+          slants: {
+            strategy: "Map the assumptions underneath your current technology stack. Which ones has AI already shortened the shelf life on?",
+            leaders: "Use this as a conversation starter with your tech leadership: what infrastructure transitions are we treating as 'later' that AI has made 'now'?",
+            operations: "Review your team's standard operating procedures for any that assume systems or tools will work the same way in two years.",
+            pm: "If your project timelines assume stable infrastructure, check that assumption \u2014 AI is making 'we'll migrate later' riskier by the quarter.",
+            admin: "Watch for shifts in vendor requirements and compliance updates \u2014 these are the first signals that underlying systems are changing."
+          },
+          challenge: {
+            steps: [
+              "Think of one technology or system your team relies on daily \u2014 your project management platform, your document workflow, your reporting pipeline.",
+              "Open your company-approved AI tool and paste this prompt: <em>\"What are the three biggest technology or infrastructure changes happening right now that could affect [name the system]? For each one, tell me: what's changing, how fast it's moving, and what a team like mine should do in the next 90 days to stay ahead of it.\"</em>",
+              "Read the output and pick the one change that surprised you most.",
+              "Share that surprise in the group \u2014 what did you learn about the shelf life of something you assumed was stable?"
+            ]
+          }
+        },
+        {
+          title: "Google Meet now turns your meetings into short AI video recaps",
+          body: "Google rolled out AI-generated video recaps in Google Meet this week, using its Google Vids tool to create <em>narrated summaries with key clips from recorded meetings</em>. The feature works automatically when meetings are recorded with notes enabled, and it follows similar moves by Microsoft and Zoom earlier this year. The pattern is now clear: AI isn't a separate product you go to. It's becoming a built-in feature of the tools your team already opens every day.",
+          slants: {
+            strategy: "When AI handles meeting summaries, the strategic question shifts from 'who takes notes?' to 'who decides what matters in the notes?'",
+            leaders: "If people can catch up on a meeting in two minutes, rethink who actually needs to be in the room \u2014 and free up your team's calendar for execution.",
+            operations: "Track how many hours your team spends on meeting catch-ups. Tools like this could recover real time for the work that moves projects forward.",
+            pm: "Test whether a two-minute AI video recap can replace the status email nobody reads. Context-sharing just got cheaper.",
+            admin: "You're often the bridge between meeting decisions and next steps. AI recaps give you a faster, more reliable starting point for follow-up."
+          },
+          challenge: {
+            steps: [
+              "Pick one meeting from this past week where you or someone on your team had to catch someone else up afterward.",
+              "Open your company-approved AI tool and paste this prompt: <em>\"I need to summarize a 45-minute team meeting for someone who couldn't attend. The key topics were: [list 3-5 topics discussed]. For each topic, give me: the key point in one sentence, any decision that was made, and any action item with the owner. Format it so someone can read it in under two minutes.\"</em>",
+              "Compare the AI summary to however the catch-up actually happened. How much time would it have saved?",
+              "Share your comparison in the group \u2014 did AI catch the important parts, or miss something only a human would know?"
+            ]
+          }
+        },
+        {
+          title: "AI infrastructure costs are dropping fast \u2014 and the real barrier to value is shifting",
+          body: "AWS used re:Invent to signal an aggressive push into enterprise AI with custom chips and vertical integration designed to drive costs down. Forbes reports a <em>price war among major cloud providers is now underway</em>, with Amazon, Microsoft, and Google competing to make AI cheaper and more accessible. For organizations still on the fence, this changes the calculus: the cost barrier is falling fast, which means the gap between companies that get value from AI and those that don't is increasingly about <em>skill and culture, not budget</em>.",
+          slants: {
+            strategy: "When AI infrastructure becomes a commodity, the strategic differentiator is knowing what to build on it \u2014 not whether you can afford it.",
+            leaders: "Invest in your team's AI fluency now. When the technology gets cheap, the organizations that know how to use it pull ahead first.",
+            operations: "Cheaper AI means more of your processes become candidates for automation. Revisit the ones where the ROI was 'not quite there yet.'",
+            pm: "Revisit project proposals that stalled on cost \u2014 the budget math changes every quarter now, and what was too expensive in Q3 may pencil out today.",
+            admin: "Watch for new features quietly appearing in tools you already use. Price competition means vendors are adding AI capabilities faster than they announce them."
+          },
+          challenge: {
+            steps: [
+              "List three processes or tasks your team spends significant time on that you've considered automating or augmenting with AI.",
+              "For each one, write down the honest reason it hasn't happened yet. Is it budget, skill, permission, or something else?",
+              "Open your company-approved AI tool and paste this prompt: <em>\"I manage a team that handles [describe your work area]. We spend a lot of time on [name the top task from your list]. What would it take to use AI to handle or assist with this? Give me: what tools already exist for this, what skills my team would need, and a realistic 30-day pilot plan to test it.\"</em>",
+              "Read the output and identify the one barrier that's actually in your control to change.",
+              "Share your finding in the group \u2014 what's the real blocker, and is it smaller than you thought?"
+            ]
+          }
+        }
+      ],
+      homework: {
+        title: "It's December and your kitchen is calling. Let AI walk you through baking something new this weekend.",
+        body: "You don't need to be a baker \u2014 you just need a free AI tool (ChatGPT, Claude, Gemini, or Perplexity) and a willingness to get flour on your hands. Try this:",
+        prompt: "\"I want to bake something this weekend but I'm a [beginner/intermediate/experienced] baker. I have about [time] and a standard home kitchen. Ask me what ingredients I already have, what flavors I like, and whether I'm baking for myself or sharing with others \u2014 then suggest three options ranked from easiest to most impressive. For whichever I pick, walk me through it one step at a time and check in before moving to the next step.\"<br><br>That technique \u2014 <em>telling AI your skill level and asking it to calibrate</em> \u2014 is adaptive difficulty. Instead of getting a recipe that assumes too much or too little, you let AI meet you where you are. It works for any skill-based task: learning guitar, starting a workout routine, picking up a new language. State your level honestly, and AI adjusts the complexity so you're challenged but not lost."
+      }
+    },
   "2026-12-04": {
       intro: "Friday's three: AWS shipped a way to prove \u2014 with math, not just testing \u2014 that AI agents won't break your rules. A bipartisan task force finds that nearly half of U.S. workers use AI but it barely touches 6% of actual work hours \u2014 the gap between experimentation and integration is where strategy lives. And Forrester predicts that for every AI agent your organization officially deploys, employees will quietly build ten more on their own. Tonight's homework: there's someone you've been meaning to write to \u2014 let AI help you draft a message that actually sounds like you.",
       trends: [
