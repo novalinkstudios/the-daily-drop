@@ -12555,5 +12555,77 @@
       "body": "Pick a free tool — ChatGPT, Claude, Gemini, or Perplexity — and use it to plan a small personal win this week: a weekend trip, a dinner for friends, or even a tricky text you need to send.",
       "prompt": "Try this and notice what happens: <em>\"Before you give me any suggestions, ask me 5 questions about my budget, timing, and preferences. Then give me three ranked options with pros and cons for each.\"</em> Watch how asking the AI to question you first produces better, more personalized answers than a one-shot request would."
     }
+  },
+  "2026-12-07": {
+    "intro": "Three stories this Monday about where the lines are being drawn — between human and AI work, between hype and real business, and between self-regulation and enforcement.",
+    "trends": [
+      {
+        "title": "YouTube draws the line: human artists keep the premium, AI tracks don't",
+        "source_url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections",
+        "body": "YouTube announced last week that fully AI-generated music will no longer share in subscription payouts — the revenue pool funded by paying members. <em>AI tracks can still earn ad revenue, but the premium stream is now reserved for human creators.</em> The platform is also rolling out a tool that lets opted-in artists flag AI-generated imitations of their singing voices for removal.",
+        "slants": {
+          "strategy": "Every industry will need its own version of this policy — a clear rule for when AI output gets the same treatment as human work, and when it doesn't.",
+          "leaders": "If your team uses AI to produce deliverables, set a clear standard now for what counts as 'our work' versus 'AI-drafted' — the teams that define this early set the norms for everyone else.",
+          "operations": "Content review workflows need a human-vs-AI classification step. It's easier to build that habit now than to retrofit it once the volume is unmanageable.",
+          "pm": "Add an attribution checkpoint to any project that involves AI-generated content — who made it, how much was AI, and does that matter for the deliverable.",
+          "admin": "When AI drafts something and you refine it, that refinement is your expertise at work. Keep a record of where your judgment adds value — it's becoming easier to prove."
+        },
+        "challenge": {
+          "steps": [
+            "Open your company-approved AI tool.",
+            "Pick one document or communication you recently helped create (nothing confidential).",
+            "Ask: <em>\"If someone reviewed this document, what parts would look like they required human judgment or insider context — and what parts could an AI have produced on its own?\"</em>",
+            "Read the response and notice where your unique knowledge made the biggest difference.",
+            "Share one insight in the group: where did human judgment matter most?"
+          ]
+        }
+      },
+      {
+        "title": "The hottest AI company writes 90% of its own code with AI",
+        "source_url": "https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin",
+        "body": "Cognition, the company behind the Devin coding agent, raised over $3 billion last week at a <em>$78 billion valuation — tripling its price in seven months</em>. The number that matters most isn't the valuation: it's that 90% of Cognition's own codebase is now written by AI. The tools teams build with are changing as fast as the products they build.",
+        "slants": {
+          "strategy": "When the company building developer tools writes 90% of its code with AI, your build-vs-buy calculus changes. Factor AI-assisted development speed into every technology investment.",
+          "leaders": "Your engineering and IT teams will ask for AI coding tools soon if they haven't already. Get ahead by understanding what these tools do and what guardrails they need.",
+          "operations": "Faster code means faster feature delivery — and faster potential for missed quality checks. Make sure QA and testing processes keep pace with AI-accelerated development.",
+          "pm": "If your development partners or vendors adopt AI coding agents, your project timelines and estimation models need updating. Ask the question now.",
+          "admin": "When teams ship faster, the supporting systems — documentation, training materials, process guides — need to keep up. Position yourself as the person who keeps everything aligned."
+        },
+        "challenge": {
+          "steps": [
+            "Open your company-approved AI tool.",
+            "Pick one process you manage or support — a checklist, a template, a recurring workflow.",
+            "Ask: <em>\"Suggest three improvements to this process that would make it clearer and faster to follow. For each, explain why the change helps.\"</em>",
+            "Review the suggestions and pick the most practical one.",
+            "Share your best improvement idea in the group."
+          ]
+        }
+      },
+      {
+        "title": "Europe is about to test whether AI regulation has teeth",
+        "source_url": "https://aiweekly.co/alerts/brussels-readies-first-ai-act-probes-of-openai-and-anthropic",
+        "body": "Bloomberg reported last week that the European Commission is preparing its first formal proceedings under the AI Act, targeting two major providers. The enforcement powers that took effect in August include the authority to demand model evaluations, restrict market access, and <em>fine providers up to 3% of global revenue</em>. Whether or not your organization operates in Europe, this sets a precedent worth understanding.",
+        "slants": {
+          "strategy": "If your plans assume AI regulation is still theoretical, this is the update. Compliance requirements are becoming operational realities, starting in Europe and spreading.",
+          "leaders": "Make sure your teams can answer a basic question: which AI tools do we use, what data flows through them, and do they meet emerging compliance standards? If that inventory doesn't exist yet, now is the time to start one.",
+          "operations": "Documentation and audit trails for AI-assisted processes are no longer optional in regulated markets. Building the habit now is cheaper than retrofitting later.",
+          "pm": "Every project using third-party AI tools now carries a regulatory dependency. Add AI compliance status to your risk register.",
+          "admin": "You may be the first person who notices when a tool changes its terms or a new policy drops. That awareness is a real organizational asset — make sure the right people hear about it."
+        },
+        "challenge": {
+          "steps": [
+            "Take five minutes to list every AI tool you've used for work in the past month — include anything from AI-assisted search to document drafting.",
+            "Next to each tool, note whether you know its data handling policy (yes, no, or not sure).",
+            "Open your AI tool and ask: <em>\"I'm creating a simple AI tool inventory for my team. What categories should I include beyond tool name and purpose? Give me a practical five-column template.\"</em>",
+            "Share your template idea in the group — others will want it too."
+          ]
+        }
+      }
+    ],
+    "homework": {
+      "title": "The year is almost over. Tonight, let AI help you figure out what actually mattered.",
+      "body": "Before the holiday rush takes over, give yourself 10 quiet minutes to look back. Open your free AI tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+      "prompt": "\"Here's what happened in my year: [tell AI about 3–5 moments from 2026 that stand out — big or small, good or hard]. Now summarize what you think mattered most to me and why, then give me three possible themes for 2027 — ranked by which one builds most on what I already care about.\"<br><br>That last move — <em>ranked by what I already care about</em> — teaches AI to filter through your values, not generic advice. The result feels like yours because it is."
+    }
   }
 }
