@@ -980,6 +980,73 @@
      Key format: "YYYY-MM-DD"
      ════════════════════════════════════════════════════════════════ */
   const DROPS = {
+  "2026-12-08": {
+      intro: "Three things worth knowing as the year winds down \u2014 and one fun challenge to try tonight.",
+      trends: [
+        {
+          title: "Industry-specific AI is becoming the bar, not the edge",
+          body: "A new Dataiku and Harris Poll survey of enterprise tech leaders, covered by CIO Dive this week, found that <em>over 90% expect industry-specific AI reasoning to be a competitive requirement by 2027</em>. Meanwhile, 63% said AI already exceeded their expectations in 2026. The takeaway: generic AI tools got you started, but the next round of value comes from AI that knows your industry's rules, language, and workflows.",
+          slants: {
+            strategy: "Start mapping where generic AI falls short in your planning \u2014 those gaps are exactly where industry-specific models will add the most value.",
+            leaders: "When evaluating AI tools for your team, ask vendors what's built specifically for your industry \u2014 not just what's configurable.",
+            operations: "The processes where AI struggles today are probably the ones with the most industry-specific logic baked in. Those are your highest-value automation targets for 2027.",
+            pm: "Add a line to your 2027 roadmap reviews: which of our AI initiatives need industry-specific models to deliver real ROI?",
+            admin: "Your deep knowledge of how things actually work in your industry is the context AI needs most \u2014 and that makes you a critical part of any rollout."
+          },
+          challenge: {
+            steps: [
+              "Pick one process you work on that feels uniquely tied to your industry \u2014 something with specialized terms, compliance rules, or domain logic.",
+              "Open your company-approved AI tool and try this prompt: <em>\"I work in [your industry]. Walk me through how you'd handle [that process], and flag anywhere you're guessing because you don't have industry-specific knowledge.\"</em>",
+              "Note where the AI gets it right and where it stumbles \u2014 that's your map of where industry-specific AI would add the most value.",
+              "Share your findings in the group: where did AI surprise you, and where did it fall short?"
+            ]
+          }
+        },
+        {
+          title: "The entry-level pipeline is being redesigned, not eliminated",
+          body: "A Vertage survey of 800 enterprise decision-makers, reported by Forbes this weekend, found that <em>19% have already reduced entry-level recruitment since implementing AI</em> \u2014 but 51% are concerned about talent shortages within five to ten years. The tension is real: AI handles more of the tasks that used to train new hires, so organizations need to deliberately redesign how early-career employees learn the work.",
+          slants: {
+            strategy: "If your team's entry-level roles are shrinking, ask what's replacing the learning those roles provided \u2014 the pipeline doesn't build itself.",
+            leaders: "The best way to avoid a talent shortage in five years is to invest in structured mentorship and AI-augmented onboarding now.",
+            operations: "Document the institutional knowledge that entry-level employees used to absorb on the job \u2014 it needs a new home before it disappears.",
+            pm: "Build onboarding into your AI project plans: if a tool replaces a junior task, include a plan for how juniors still learn that skill.",
+            admin: "Your experience navigating real-world complexity is exactly what can't be automated. Finding ways to pass that knowledge along makes you essential."
+          },
+          challenge: {
+            steps: [
+              "Think about the last person who was new to your team. What tasks did they learn on that AI could now handle?",
+              "Open a note and list those tasks. Next to each one, write: <em>\"What did this task actually teach them?\"</em>",
+              "For each learning outcome, brainstorm one way a new hire could still develop that skill even if AI handles the task.",
+              "Share your best idea in the group \u2014 how do you train people when the training ground shifts?"
+            ]
+          }
+        },
+        {
+          title: "AI agents just got their first real guardrails",
+          body: "AWS unveiled Greenlight at re:Invent last week \u2014 a governance layer that uses <em>formal logic to enforce what AI agents can and can't do</em>. The key design choice: rules sit outside the agent's reasoning loop, so the agent can't see them, reinterpret them, or work around them. It starts from deny-by-default \u2014 no tool access, no network, nothing \u2014 until a human explicitly approves it.",
+          slants: {
+            strategy: "Agent governance is becoming a procurement question. If your AI vendors can't explain how they enforce boundaries, that's a gap worth flagging.",
+            leaders: "Start the conversation with your tech team now: what are our agents allowed to do, and who decided? The answer shapes your risk posture for 2027.",
+            operations: "Deny-by-default is the right starting posture for any agent touching production systems. If yours doesn't work that way, ask why.",
+            pm: "Add \"agent permissions and boundaries\" to your AI project kickoff checklist \u2014 it's the security review for autonomous tools.",
+            admin: "Knowing the right governance questions to ask when someone wants to deploy an AI agent makes you the person who prevents problems before they start."
+          },
+          challenge: {
+            steps: [
+              "Think about one AI tool or automation your team uses today \u2014 a Copilot, a chatbot, an automated workflow.",
+              "Write down three questions: <em>\"What can this tool access? What actions can it take without a human approving? Who set those boundaries?\"</em>",
+              "If you can answer all three confidently, you're ahead of most teams. If you can't, you've found a conversation worth starting.",
+              "Share what you discovered \u2014 or what you couldn't find out \u2014 in the group."
+            ]
+          }
+        }
+      ],
+      homework: {
+        title: "Tonight, find out if you can explain your job to a 10-year-old.",
+        body: "Here's the test: if you can't explain what you do simply, AI can't help you do it well either. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+        prompt: "\"I'm going to describe my job in one paragraph. Rewrite my description so a curious 10-year-old would understand it \u2014 but don't dumb it down. Keep the important parts and make them vivid. Here's what I do: [describe your job in 3\u20134 sentences].\"<br><br>The technique \u2014 <em>constraining the audience</em> \u2014 forces AI to find the clearest version of your ideas. If the 10-year-old version surprises you, that's the version your stakeholders probably need too."
+      }
+    },
   "2026-12-07": {
       intro: "Three stories this Monday about where the lines are being drawn \u2014 between human and AI work, between hype and real business, and between self-regulation and enforcement.",
       trends: [
