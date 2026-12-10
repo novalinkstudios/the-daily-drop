@@ -12697,5 +12697,75 @@
       "body": "Here's the test: if you can't explain what you do simply, AI can't help you do it well either. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
       "prompt": "\"I'm going to describe my job in one paragraph. Rewrite my description so a curious 10-year-old would understand it — but don't dumb it down. Keep the important parts and make them vivid. Here's what I do: [describe your job in 3–4 sentences].\"<br><br>The technique — <em>constraining the audience</em> — forces AI to find the clearest version of your ideas. If the 10-year-old version surprises you, that's the version your stakeholders probably need too."
     }
+  },
+  "2026-12-09": {
+    "intro": "Three things worth knowing today as organizations sharpen their approach to AI - and one personal challenge for tonight.",
+    "trends": [
+      {
+        "title": "The real AI value is stuck between adoption and integration",
+        "source_url": "https://servicetrade.com/resources/reports/ai-on-the-job-full/",
+        "body": "ServiceTrade's first AI report, surveying 927 commercial contractors, found that <em>72% already use AI somewhere - but only 12% have built it into their core operations</em>. Meanwhile, 57% say a quarter or more of their team's time still goes to scheduling, documentation, and compliance paperwork. The tools exist. The integration doesn't.",
+        "slants": {
+          "strategy": "Map the gap between where your teams use AI and where AI is actually embedded in workflows - that gap is your biggest efficiency play for 2027.",
+          "leaders": "Ask each team lead one question this week: where are people copying AI output into another system by hand? Those manual bridges are your integration priorities.",
+          "operations": "If your SOPs still route work through the same pre-AI steps, you're running double processes - once with AI and once without.",
+          "pm": "Add an integration-status column to your AI initiative tracker: tool adopted, workflow redesigned, or fully embedded. Most will be stuck at step one.",
+          "admin": "You know where the workarounds live. That knowledge is exactly what turns an AI tool into an AI-powered process."
+        },
+        "challenge": {
+          "steps": [
+            "Pick one recurring process you touch every week - a report, a scheduling task, a compliance check.",
+            "Open your company-approved AI tool and try this prompt: <em>\"I currently do [describe the process step by step]. Identify which steps could be handled by AI automatically, which need a human check, and which are manual bridges that could be eliminated.\"</em>",
+            "Compare the AI's breakdown to how the process actually runs today. Note where the gaps are.",
+            "Share your biggest gap in the group - where is your team doing unnecessary manual work between AI and reality?"
+          ]
+        }
+      },
+      {
+        "title": "AI is getting its rules of the road - and that's good news for planners",
+        "source_url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+        "body": "Microsoft CEO Satya Nadella backed a five-point AI safety framework this week, calling for <em>government evaluations of frontier models before release</em> and legal limits modeled on aerospace and nuclear oversight. When the world's largest AI platform company asks for formal regulation, it signals the industry is building infrastructure for long-term trust - not retreating from ambition.",
+        "slants": {
+          "strategy": "Formal AI governance frameworks mean more predictable rules for procurement, risk, and compliance - which makes multi-year AI planning easier, not harder.",
+          "leaders": "Use this moment to start your own governance conversation with your team: what are our AI boundaries today, and who set them?",
+          "operations": "Clear regulatory standards mean your AI vendors will have to meet real benchmarks - which reduces the risk of tools changing unpredictably under you.",
+          "pm": "Add a governance checkpoint to your AI project templates now. When the rules arrive, your projects will already be built for them.",
+          "admin": "Understanding AI governance basics - who approves what, what data goes where - puts you ahead of most people in the room."
+        },
+        "challenge": {
+          "steps": [
+            "Open your company-approved AI tool and try this prompt: <em>\"If my organization were building an AI governance framework from scratch, what are the five most important questions we'd need to answer first? Keep them practical and jargon-free.\"</em>",
+            "Read the five questions and pick the one your team would struggle most to answer today.",
+            "Write a one-sentence answer based on what you currently know - even if it's \"I don't think anyone has decided this yet.\"",
+            "Share your toughest question and your best answer in the group."
+          ]
+        }
+      },
+      {
+        "title": "Three in four organizations have paused an AI project - and that's the smart move",
+        "source_url": "https://mediarelease.co/us/mr03617-equinix-87-percent-enterprises-ai-network-architectures-08122026.html",
+        "body": "A new Equinix survey of 805 enterprise technology leaders found that <em>76% have paused, delayed, scaled back, or canceled at least one AI initiative</em> - even as 87% expect AI to reshape their infrastructure within three years. That's not a contradiction. It's discipline: organizations are learning which bets to double down on and which to walk away from.",
+        "slants": {
+          "strategy": "If you haven't paused or killed an AI initiative yet, you may not be evaluating them critically enough. The best portfolios include intentional stops.",
+          "leaders": "Give your teams explicit permission to pause an AI project that isn't delivering - and treat it as a learning event, not a setback.",
+          "operations": "A paused pilot that produced clear findings is more valuable than a running project nobody's measuring.",
+          "pm": "Build go/no-go decision points into every AI project plan. The ability to stop early saves more budget than any optimization.",
+          "admin": "If an AI tool isn't making your work easier after a few weeks of real use, saying so early is a service to your whole team."
+        },
+        "challenge": {
+          "steps": [
+            "Think about an AI tool or initiative your team tried that didn't work as expected - or one that's still running but nobody's sure it's helping.",
+            "Open a note and write three things: <em>\"What was the original goal? What actually happened? What would we do differently?\"</em>",
+            "Even if the project is still active, this 30-second audit often reveals whether it's worth continuing or pausing.",
+            "Share your mini post-mortem in the group - the best learning usually comes from projects we paused, not the ones we finished."
+          ]
+        }
+      }
+    ],
+    "homework": {
+      "title": "Pick a room that bugs you. Tonight, let AI reimagine it in three levels of effort.",
+      "body": "You don't need a renovation - sometimes one change is enough. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+      "prompt": "\"Here's a room in my home I want to improve: [describe the room - size, what's in it, what bothers you about it, what you like]. Give me three redesign ideas ranked by effort: one I can do tonight with what I already own, one I can do this weekend for under $50, and one bigger change worth saving for. For each, explain why it would change how the room feels.\"<br><br>The technique - <em>asking for ranked options at different effort levels</em> - works for any decision. It stops AI from giving you one answer and starts it giving you a menu you can actually choose from."
+    }
   }
 }
