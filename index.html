@@ -980,6 +980,143 @@
      Key format: "YYYY-MM-DD"
      ════════════════════════════════════════════════════════════════ */
   const DROPS = {
+  "2026-12-11": {
+      intro: "Today's stories all point the same direction: the gap between what leaders think AI is delivering and what's actually happening on the ground is closing fast \u2014 in boardrooms, in shared tools, and in how teams talk about impact.",
+      trends: [
+        {
+          title: "Boards are finally putting AI on the agenda, and they want your help",
+          body: "Corporate directors now rank AI oversight as one of their top priorities heading into 2027, but most admit they're not ready for the job. A new <em>National Association of Corporate Directors</em> survey found Only 28% of directors feel \"very\" or \"fully\" prepared to fulfill their AI oversight duties, and just 22% feel \"very\" or \"extremely\" confident in their board's collective ability to support the company's AI strategy (NACD, December 2026). That gap is an opening for anyone who can translate AI activity into board-ready language.",
+          slants: {
+            strategy: "This is your moment to build the AI governance one-pager your leadership team doesn't have yet \u2014 frameworks, use cases, and guardrails in one place.",
+            leaders: "Boards are hungry for translators between AI activity and business risk, so being the manager who can brief up clearly on AI puts you in the room.",
+            operations: "Start documenting your team's AI use cases and controls now, before someone upstream asks for them under pressure.",
+            pm: "Add a simple AI governance checklist to your project charters so you're already answering the questions boards are starting to ask.",
+            admin: "If you support leadership meetings, you're perfectly positioned to start organizing the AI-related materials that boards will soon expect to see."
+          },
+          challenge: {
+            steps: [
+              "Open your company-approved AI tool and think of one AI use case your team already relies on (a report generator, a summarizer, a chatbot, etc.).",
+              "Prompt it with: <em>\"Act as a governance advisor. Write a 150-word board-ready summary of this AI use case covering what it does, what human reviews it, and what risk it manages: [describe your use case].\"</em>",
+              "Read the draft and check it actually matches how your team really uses the tool \u2014 edit anything that oversells or undersells it.",
+              "Save the summary somewhere your manager can find it if asked.",
+              "Share your one-pager in the group \u2014 bonus points if someone else's use case gives you an idea for your own team."
+            ]
+          }
+        },
+        {
+          title: "Your coworkers are already building AI tools you could be using",
+          body: "Anthropic just launched an Explore page inside Claude where teams can browse, reuse, and remix small AI-built tools their colleagues have already created. Anthropic has launched an Explore page for Claude, letting Team and Enterprise users discover, use, and remix AI-built artifacts created by coworkers, which are Claude-generated tools like dashboards or calculators that can use live data and be installed as apps on Mac or Windows. One early adopter shows the scale of what's possible: Klaviyo teams have built over 7,000 artifacts this year. The lesson applies even without this exact feature \u2014 someone on your team has probably already built the spreadsheet-killer you need.",
+          slants: {
+            strategy: "Before building a new planning template from scratch, ask around \u2014 there's a good chance a usable version already exists somewhere on your team.",
+            leaders: "Name one 'tool champion' on your team whose job is to surface and share useful AI-built dashboards or trackers instead of letting everyone reinvent them solo.",
+            operations: "Audit the small AI tools already floating around your function and standardize on the best one instead of running five versions of the same tracker.",
+            pm: "Adapt an existing AI-built project tracker from a colleague instead of building your status report system from zero \u2014 it'll save you a full afternoon.",
+            admin: "Ask your team if anyone's built a scheduling, intake, or request-tracking tool with AI already \u2014 borrowing beats building every time."
+          },
+          challenge: {
+            steps: [
+              "Pick one small, repetitive task you do by hand (a tracker, a calculator, a checklist).",
+              "In your company-approved AI tool, prompt: <em>\"Build me a simple tool that does [your task]. Ask me clarifying questions first before building it.\"</em>",
+              "Answer its questions, then review what it builds \u2014 test it with one real example to make sure the logic holds up.",
+              "Tweak anything that's off by asking the AI to adjust it directly.",
+              "Share what you built in the group so a teammate can reuse it instead of starting from scratch."
+            ]
+          }
+        },
+        {
+          title: "Leaders feel the AI lift; most employees don't yet \u2014 and that's a fixable gap",
+          body: "A year-end review of employee experience data finds a real perception split: a Vertage survey found that 71% of business decision-makers believed AI had increased their organization's capacity, while only 43% of workers said the same (Employee Experience Magazine, December 2026). That's not a sign AI isn't working \u2014 it's a sign the people closest to the work haven't been asked where it's actually landing.",
+          slants: {
+            strategy: "Build a quick feedback loop into your next planning cycle so AI investment decisions are based on where teams actually feel the lift, not just where leadership assumes it.",
+            leaders: "Ask your team directly where AI is saving them real time versus where it's just adding a step \u2014 that one conversation closes more of the gap than any dashboard.",
+            operations: "Walk through one AI-touched workflow end to end with the people who run it daily; the gap between promised and felt capacity usually hides in the handoffs.",
+            pm: "Add a 'did AI actually help this sprint' question to your retro \u2014 it's a fast way to catch where a tool looks good on paper but isn't landing.",
+            admin: "Your firsthand view of which AI tools genuinely save you time versus create extra cleanup is exactly the data leadership is missing \u2014 say so."
+          },
+          challenge: {
+            steps: [
+              "Think of one AI tool your team uses regularly.",
+              "In your company-approved AI tool, prompt: <em>\"Write 3 short, non-judgmental survey questions I can ask my team about whether this AI tool is actually saving them time: [name the tool].\"</em>",
+              "Send the questions to two or three teammates informally \u2014 no need for a formal survey tool.",
+              "Compare what you hear to what you assumed before asking.",
+              "Share the gap (or the confirmation) with the group \u2014 it's useful data either way."
+            ]
+          }
+        }
+      ],
+      homework: {
+        title: "Let AI plan something just for you this week",
+        body: "Pick something personal you've been putting off \u2014 planning a weekend trip, decoding a confusing bill, or writing a tricky text to a friend \u2014 and try it with ChatGPT, Claude, Gemini, or Perplexity (all free).",
+        prompt: "Try this: <em>\"I need help with [your task]. Before you give me any suggestions, ask me 3 questions to understand what I actually want.\"</em> Answer its questions honestly, then see how much better the result is compared to just asking it to do the task cold \u2014 that's the power of letting AI ask before it answers."
+      }
+    },
+  "2026-12-10": {
+      intro: "Three things worth knowing this Thursday about the gap between how people feel about AI and what organizations are actually building. Plus one prompt to try tonight.",
+      trends: [
+        {
+          title: "Public AI skepticism just hit a new high, and the best teams are using it",
+          body: "Pew Research Center published a major AI attitudes study yesterday, surveying over 5,000 U.S. adults. The headline: <em>72% of Americans now believe AI is developing too quickly</em>, up nine points from February. Skepticism rose across every category Pew tracks, from environmental impact to education to economic fairness. This isn't anti-technology backlash. It's a trust gap, and organizations that address it honestly will have a smoother path to adoption.",
+          slants: {
+            strategy: "Public skepticism reflects real concerns your internal stakeholders share. Building an honest, specific AI communication plan is now a strategic advantage.",
+            leaders: "If your team is anxious about AI, don't dismiss it. Address it directly. Specific, honest answers about what's changing and what isn't build the trust that makes adoption possible.",
+            operations: "Public skepticism often mirrors unspoken concerns on your own team. Create a low-pressure channel (a Slack thread, a standing agenda item) where people can ask the real questions.",
+            pm: "Factor stakeholder sentiment into your AI project plans. A technically sound rollout can stall when the people using it don't trust the process behind it.",
+            admin: "Your honest questions about AI are shared by most people. That makes you a credible voice for how adoption actually feels on the ground, and that perspective is valuable."
+          },
+          challenge: {
+            steps: [
+              "Think about one AI tool or change your team has adopted in the past year.",
+              "Open your company-approved AI tool and try this prompt: <em>\"Draft a 3-paragraph internal FAQ about [this AI tool or change]. Address the three most common concerns honestly, without sugarcoating, and end each answer with what's actually in the team's control.\"</em>",
+              "Read the FAQ and edit it to match your team's real concerns, the ones you've heard in hallways, Slack, or one-on-ones.",
+              "Share your best FAQ answer in the group: what concern did your team most need addressed honestly?"
+            ]
+          }
+        },
+        {
+          title: "The organizations breaking through AI pilot mode are redesigning work, not buying more tools",
+          body: "Gartner surveyed nearly 300 infrastructure and operations leaders and presented the results this week at their Las Vegas conference: <em>35% of organizations remain locked in the AI pilot phase</em>, running experiments but not scaling to production. The bottleneck isn't the technology. It's operating models and governance structures that haven't been redesigned for how AI actually works.",
+          slants: {
+            strategy: "If your AI initiatives have been in pilot for more than two quarters, the technology isn't the problem. Your operating model is. That's a strategy question, not a tech one.",
+            leaders: "Give one team the authority to redesign a workflow around AI from scratch, not just add AI to the existing process. That's how pilots graduate to production.",
+            operations: "Pilots that never scale usually die from process debt: too many approvals, unclear ownership, no one accountable for the transition to production.",
+            pm: "Add a pilot graduation plan to every AI initiative, with a date, success criteria, and a named owner for the production handoff.",
+            admin: "If you've been part of a pilot that feels stuck, your observations about what's actually blocking progress are exactly what decision-makers need to hear."
+          },
+          challenge: {
+            steps: [
+              "Identify one AI initiative at your organization that's been in pilot or testing mode for more than three months.",
+              "Open a note and answer three questions: <em>\"What was the original success criteria? Who owns the decision to scale? What's the one thing blocking graduation to production?\"</em>",
+              "If you can't answer all three, that's your finding: the pilot is stuck because nobody defined what done looks like.",
+              "Share your diagnosis in the group: what's really keeping your team's AI pilot from graduating?"
+            ]
+          }
+        },
+        {
+          title: "AI just got its own work email, and that changes how teams operate",
+          body: "Google announced this week that Gemini AI agents, called \"minis,\" are rolling out inside Google Workspace with <em>their own email addresses, Drive storage, and calendar access</em>. Each mini operates as a distinct team member with its own workspace identity, governed by admin controls. AI isn't just a sidebar tool anymore. It's moving into the org chart.",
+          slants: {
+            strategy: "When AI agents have their own identity in collaboration tools, the planning question shifts from \"how do we use AI?\" to \"how do we design teams that include AI members?\"",
+            leaders: "Before your team gets AI agents with their own inboxes, set the governance: who creates them, what they can access, and who's accountable for what they do.",
+            operations: "AI agents with their own Drive and email mean new questions about data flow, permissions, and audit trails. Ops teams should answer those before IT rolls them out.",
+            pm: "If AI agents join your team's shared workspace, your RACI chart needs an update. Define what the agent owns, what it assists, and what stays human-only.",
+            admin: "You'll likely be one of the first people to interact with these agents in daily workflow. Your feedback on what works and what's confusing shapes how the rollout goes for everyone."
+          },
+          challenge: {
+            steps: [
+              "Think about one recurring team task that involves gathering information from email, documents, or calendars: a weekly summary, a meeting prep package, a status update.",
+              "Open your company-approved AI tool and try this prompt: <em>\"If I had an AI teammate who could read my team's shared email, documents, and calendar, here's a task I'd delegate: [describe the task]. Write a one-page briefing on what this AI teammate would need access to, what permissions it would require, and what could go wrong.\"</em>",
+              "Review the briefing and notice which permissions feel comfortable and which feel risky. That's your governance instinct at work.",
+              "Share your task idea and your biggest governance question in the group."
+            ]
+          }
+        }
+      ],
+      homework: {
+        title: "Tonight, let AI coach you through taking a better photo with whatever camera you already have.",
+        body: "Your phone camera is more capable than you think. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+        prompt: "\"I want to take a great photo of [describe your subject: my dog on the couch, the view from my window, my dinner plate, a friend's portrait]. I'm using [your phone model or camera]. The lighting is [describe it: dim living room, golden hour, overhead fluorescent, cloudy afternoon]. I have no photography training. Give me exactly three specific adjustments I can make right now to get a noticeably better shot, and explain each one in plain language.\"<br><br>That technique, <em>stacking multiple constraints in a single prompt</em> (the subject, the tool, the lighting, your skill level, the output format), is called constraint stacking. The more specific boundaries you give AI, the more targeted and useful the answer becomes. Vague questions get vague answers. Try it anywhere: instead of \"help me write an email,\" say \"help me write a two-paragraph email to my manager about pushing a deadline, in a tone that's direct but not defensive.\" Constraints are instructions."
+      }
+    },
   "2026-12-09": {
       intro: "Three things worth knowing today as organizations sharpen their approach to AI - and one personal challenge for tonight.",
       trends: [
