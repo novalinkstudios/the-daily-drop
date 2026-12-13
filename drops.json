@@ -12910,5 +12910,75 @@
       "body": "Pick something personal you've been putting off — planning a weekend trip, decoding a confusing bill, or writing a tricky text to a friend — and try it with ChatGPT, Claude, Gemini, or Perplexity (all free).",
       "prompt": "Try this: <em>\"I need help with [your task]. Before you give me any suggestions, ask me 3 questions to understand what I actually want.\"</em> Answer its questions honestly, then see how much better the result is compared to just asking it to do the task cold — that's the power of letting AI ask before it answers."
     }
+  },
+  "2026-12-12": {
+    "intro": "Saturday's three: Time's Person of the Year runs an AI safety company, and that says something about where real value is heading. The OECD finds three-quarters of adults have tried AI but only 6% use it daily at work, revealing the biggest integration gap in modern business. And Microsoft's president calls for AI guardrails, signaling that governance just became a leadership-level priority. Tonight's homework: it's the weekend, so pick an instrument you've always wanted to play and let AI give you your first lesson.",
+    "trends": [
+      {
+        "title": "The person who defined 2026 runs an AI safety company",
+        "source_url": "https://thenextweb.com/news/dario-amodei-time-person-of-the-year-2026",
+        "body": "Time named Anthropic CEO Dario Amodei its 2026 Person of the Year, the eighth solo business leader to receive the honor. The magazine cited him <em>\"for pioneering a new form of intelligence, for giving voice to the promise and the risks of this new age.\"</em> The signal for organizations: the person at the center of AI's biggest year built a company around the idea that safety and capability aren't opposites. They're the same strategy.",
+        "slants": {
+          "strategy": "The organizations getting AI right are treating safety as a strategic advantage, not a compliance checkbox.",
+          "leaders": "When you frame AI governance as forward-thinking rather than restrictive, your team experiments more because they trust the guardrails.",
+          "operations": "Building evaluation checkpoints into AI-assisted workflows now prevents expensive trust breakdowns later.",
+          "pm": "Include a \"risk and trust\" section in your next AI project plan. It changes how stakeholders engage with the work.",
+          "admin": "You already manage sensitive processes with care and judgment. That skill set is exactly what responsible AI adoption needs."
+        },
+        "challenge": {
+          "steps": [
+            "Think of one AI-assisted process your team uses or is considering: a report, a recommendation, a workflow step.",
+            "Open your company-approved AI tool and add this prompt: <em>\"Here's a process we're using AI for: [describe it briefly]. What are three things that could go wrong, not catastrophically, just in ways that would erode trust or accuracy over time? For each risk, suggest one simple check we could add.\"</em>",
+            "Read the response and pick the one risk you hadn't considered before.",
+            "Share that risk and the check you'd add in the community group."
+          ]
+        }
+      },
+      {
+        "title": "Most people have tried AI. Now organizations need to close the gap",
+        "source_url": "https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html",
+        "body": "The OECD's Global Economic Survey on AI, presented this week, found that <em>60-75% of adults in OECD countries have used generative AI</em>, but daily workplace use sits at just 6%. The gap isn't about access or curiosity. People are already experimenting on their own. It's about organizations not yet building AI into how work actually gets done.",
+        "slants": {
+          "strategy": "That 6% figure is your window. Teams that move from experimentation to integration first will set the pace for everyone else.",
+          "leaders": "Your people are already curious. What they need from you is permission, structure, and clear use cases at work.",
+          "operations": "The bottleneck isn't the technology. It's the workflows that haven't been redesigned to include it yet.",
+          "pm": "Map where AI could slot into your existing project workflows: status updates, risk assessments, meeting prep. Pilot one this month.",
+          "admin": "You've probably tried AI for personal tasks already. Bring that same curiosity to one recurring work task this week."
+        },
+        "challenge": {
+          "steps": [
+            "Pick three recurring tasks from your workweek, things you do every week without fail.",
+            "Open your company-approved AI tool and try this prompt: <em>\"I work in [your role] at a large organization. Here are three recurring weekly tasks: [list them]. For each, tell me whether AI could help, how specifically it would work, and rate the difficulty of integrating it from 1 to 5.\"</em>",
+            "Look at the task rated easiest to integrate and write down one concrete step to pilot it next week.",
+            "Share your easiest-to-integrate task and your pilot plan in the group."
+          ]
+        }
+      },
+      {
+        "title": "AI governance just earned a seat at the leadership table",
+        "source_url": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns",
+        "body": "Microsoft president Brad Smith called this week for mandatory government evaluations of advanced AI models before public release, writing that AI is <em>\"slipping beyond our control.\"</em> When one of AI's largest investors publicly asks for guardrails, it signals something important: governance isn't slowing AI down. It's becoming the foundation that makes real adoption possible.",
+        "slants": {
+          "strategy": "If a company that has invested billions in AI is asking for regulation, the smart move is to build internal governance frameworks before they're mandated.",
+          "leaders": "Frame AI governance to your team as an enabler, not a brake. Clear boundaries make people more willing to experiment.",
+          "operations": "Start documenting which AI tools your team uses and for what. That inventory will be essential when policies formalize.",
+          "pm": "Add an AI governance checkpoint to your project templates now. It's far easier to build in than bolt on later.",
+          "admin": "You're often the first to notice when a new tool enters the workflow. That awareness is exactly what governance teams need."
+        },
+        "challenge": {
+          "steps": [
+            "Think about the AI tools your team currently uses or has started experimenting with.",
+            "Open your company-approved AI tool and try this prompt: <em>\"I want to create a simple one-page AI usage inventory for my team. Ask me five questions about what tools we use, what data they touch, and who approves new tools. Then generate a clean inventory template I can share.\"</em>",
+            "Review the template and adjust it for your team's specific situation.",
+            "Share your template or your biggest surprise from the exercise in the group."
+          ]
+        }
+      }
+    ],
+    "homework": {
+      "title": "It's the weekend. Pick an instrument you've always wanted to play and let AI give you your first real lesson.",
+      "body": "You don't need to own the instrument yet. AI can tell you whether to start, what to look for, and how to get your first sounds out of it today. Open your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+      "prompt": "\"I've always wanted to learn [piano / guitar / ukulele / drums / harmonica / violin / bass / or name your own]. My current experience level is [total beginner / played a little years ago / can read music but never played this one]. I have about 30 minutes today. Give me a realistic first lesson: what I need to get started (including budget-friendly options if I don't own one yet), three things to practice in my first session, one song or riff I could actually attempt by the end of the week, and the single most common beginner mistake to avoid. Be honest about what's hard.\"<br><br>That technique is <em>scoping to a single session</em>. Instead of asking AI for a full learning plan (which feels overwhelming and sits in a bookmark forever), you ask for exactly what you can do today, right now, in the time you actually have. It works for anything you've been meaning to start: a language, a craft, a fitness habit, a creative project. Shrink the ask to one session and you'll actually do it."
+    }
   }
 }
