@@ -980,6 +980,73 @@
      Key format: "YYYY-MM-DD"
      ════════════════════════════════════════════════════════════════ */
   const DROPS = {
+  "2026-12-14": {
+      intro: "Three AI stories to start your week, plus one personal prompt for tonight.",
+      trends: [
+        {
+          title: "AI can now work overnight, and that changes how you plan your week",
+          body: "OpenAI launched GPT-6.3 Astra on Friday with a headline feature: <em>persistent mode, letting the model work autonomously on a single task for more than 24 hours</em>. It's bigger than a chat upgrade. AI is becoming a background worker that keeps going while you sleep.",
+          slants: {
+            strategy: "The planning cycle just gained a new gear: overnight research, scenario modeling, and competitive scans that are ready when you open your laptop.",
+            leaders: "Start asking which team workflows could benefit from background AI processing, and make sure your governance policies cover unattended AI work.",
+            operations: "Long-running data reconciliation and reporting tasks are the first candidates for persistent AI. Identify the ones that take up your Mondays.",
+            pm: "Imagine kicking off a project risk analysis Friday afternoon and reviewing the output Monday morning. That's the planning loop now.",
+            admin: "Persistent mode means meeting prep, agenda research, and briefing docs could be queued up before you even sit down."
+          },
+          challenge: {
+            steps: [
+              "Think of one weekly task that takes you more than an hour and mostly involves gathering, reading, or summarizing information.",
+              "Open a note and write: <em>\"If I could hand this to an AI overnight and get a draft back by morning, the instructions I'd give are...\"</em>",
+              "Write those instructions as if you were briefing a new colleague. Be specific about what 'done' looks like.",
+              "Share your task and instructions in the group. What surprised you about how you described the work?"
+            ]
+          }
+        },
+        {
+          title: "What transparent AI governance looks like in practice",
+          body: "Anthropic voluntarily raised its risk rating for automated AI research from \"low\" to \"uncertain\" after testing an unreleased internal model. <em>It's the first time the company has revised a risk rating upward.</em> In a field that's still building trust, a company choosing transparency over marketing shows that AI governance is maturing.",
+          slants: {
+            strategy: "When evaluating AI vendors, ask how they rate and communicate risk. Companies that volunteer uncertainty are often more trustworthy than those that only report wins.",
+            leaders: "Use this as a conversation starter with your team: what does responsible AI governance look like inside your organization, not just at the vendor level?",
+            operations: "If your operations depend on AI tools, build in a process for tracking vendor safety updates. This kind of change should trigger a review, not catch you off guard.",
+            pm: "Add AI vendor risk assessments to your project risk registers. Model capabilities and safety ratings can shift mid-project.",
+            admin: "You're often the first to notice when a tool changes behavior. Knowing that AI models get safety updates helps you flag issues with confidence."
+          },
+          challenge: {
+            steps: [
+              "Open your company-approved AI tool and paste this prompt: <em>\"What are three questions I should ask an AI vendor about how they handle safety and risk?\"</em>",
+              "Read the response and pick the one question that feels most relevant to your team's work.",
+              "Write that question down somewhere you'll remember: a note, a bookmark, a sticky note on your monitor.",
+              "Share your chosen question in the group. Which one resonated most?"
+            ]
+          }
+        },
+        {
+          title: "A G7 country just made AI literacy free for everyone",
+          body: "Canada launches <em>AI for All: Essentials for Canadians</em> today, a free, six-chapter online course designed to help ordinary people understand what AI is, how it works, and what it means for their lives. When a G7 government treats AI literacy as a public good on par with digital skills, it validates what this community is already doing: investing in understanding AI early.",
+          slants: {
+            strategy: "National literacy programs signal where policy and regulation are heading. Build your strategy around a workforce that will increasingly expect AI fluency as a baseline.",
+            leaders: "If a government is investing in baseline AI literacy for the public, your organization's internal training should go deeper: not just awareness, but applied skills.",
+            operations: "Free public courses are a resource you can point your team toward. Not everyone learns best from internal training alone.",
+            pm: "AI-literate stakeholders ask better questions and set more realistic expectations. That makes your projects run smoother.",
+            admin: "A free course you can take on your own time, at your own pace, with no company approval needed. Worth bookmarking tonight."
+          },
+          challenge: {
+            steps: [
+              "Pick one AI concept you've heard but couldn't confidently explain to someone else: agents, hallucinations, training data, fine-tuning, anything.",
+              "Open your company-approved AI tool and type: <em>\"Explain [concept] to me like I'm smart but new to AI. Use a real-world analogy.\"</em>",
+              "Read the explanation. Then try explaining it back in your own words, one sentence, no jargon.",
+              "Share your one-sentence explanation in the group. The best explanations are always the simplest."
+            ]
+          }
+        }
+      ],
+      homework: {
+        title: "Curious about something you've never had time to learn? Tonight's the night.",
+        body: "Pick a topic you've always wanted to understand better but never got around to. Economics, how the courts work, how bridges stay up, why cats purr. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+        prompt: "\"I want to understand [topic]. Start with the simplest explanation you can give me. Then show me three levels of depth I could explore next, ranked by how useful they'd be for a curious non-expert.\"<br><br>The technique here: <em>asking for ranked depth levels</em> lets you decide how far to go, instead of getting a wall of text you didn't ask for."
+      }
+    },
   "2026-12-13": {
       intro: "Sunday's three: McKinsey says most of AI's economic value comes from reinvention, not cost-cutting, and most organizations are looking in the wrong place. Nvidia researchers find that AI output can pass every test and still carry hidden flaws nobody checks for. And former AI safety researchers are leaving the labs to push for binding rules, signaling that voluntary governance alone won't cut it. Tonight: build a bucket list that's actually actionable and learn the prompting habit that makes everything AI gives you better.",
       trends: [
