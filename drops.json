@@ -13121,5 +13121,75 @@
       "body": "Pick a topic you've always wanted to understand better but never got around to. Economics, how the courts work, how bridges stay up, why cats purr. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
       "prompt": "\"I want to understand [topic]. Start with the simplest explanation you can give me. Then show me three levels of depth I could explore next, ranked by how useful they'd be for a curious non-expert.\"<br><br>The technique here: <em>asking for ranked depth levels</em> lets you decide how far to go, instead of getting a wall of text you didn't ask for."
     }
+  },
+  "2026-12-15": {
+    "intro": "Tuesday's three: South Korea launches free AI assistants for every citizen today, a signal that governments are treating AI access as infrastructure. Valoir finds that 9% of organizations have built the foundation to develop AI skills at scale, and they're pulling ahead. And the AI vendor market is maturing fast, giving enterprise buyers more leverage than ever. Tonight's homework: let AI help you redesign your morning routine from scratch.",
+    "trends": [
+      {
+        "title": "South Korea bets that AI access is infrastructure, not luxury",
+        "source_url": "https://www.koreaherald.com/article/10851767",
+        "body": "South Korea launched free, government-backed AI assistants for its entire population today. Three consortia (SK Telecom, KT, and Kakao) are rolling out services that let citizens preview public benefits, apply for programs, and get <em>round-the-clock help with taxes, welfare, and safety</em>. The bet: AI access is a public good, not a premium product.",
+        "slants": {
+          "strategy": "When a major economy treats AI access as infrastructure, it's a leading indicator. Start thinking about what universal AI fluency does to your planning assumptions.",
+          "leaders": "If a whole country is building AI fluency at once, the bar for what your team knows is moving fast. Invest in training now, before it's table stakes everywhere.",
+          "operations": "Government-scale AI services generate new integration patterns and data standards your systems will eventually need to work with.",
+          "pm": "Public-sector AI rollouts raise stakeholder expectations. Your project timelines should assume that everyone, customers, partners, and regulators, is getting more AI-literate, faster.",
+          "admin": "When AI handles routine forms and applications for an entire population, the value shifts to knowing which questions to ask and how to interpret the results. That's your edge."
+        },
+        "challenge": {
+          "steps": [
+            "Open your company-approved AI tool.",
+            "Paste this prompt: <em>\"I work in [your role] at a large enterprise. If every citizen in our key markets had free AI access starting today, what are the three biggest implications for how we serve customers, train employees, and plan strategy? Be specific to my role.\"</em>",
+            "Read the response and pick the one implication you hadn't considered before.",
+            "Share your most surprising implication in the group."
+          ]
+        }
+      },
+      {
+        "title": "Organizations that invest in AI skill infrastructure are pulling ahead",
+        "source_url": "https://www.globenewswire.com/news-release/2026/12/14/3420582/0/en/only-9-percent-of-organizations-have-the-foundation-to-optimize-workforce-skills-in-ai-era-says-new-research-from-valoir.html",
+        "body": "New research from Valoir finds that <em>only 9% of organizations have the processes and data to develop workforce AI skills at scale</em>. The rest are investing in AI tools without the foundation to help people actually use them well. It's the equivalent of buying everyone a gym membership without building the gym.",
+        "slants": {
+          "strategy": "If your AI strategy includes a skills development plan with measurable milestones, you're in the top 10%. If not, that's the fastest move you can make.",
+          "leaders": "The 9% who have skill infrastructure in place are pulling ahead. The differentiator isn't AI spend. It's whether your people can grow with the tools.",
+          "operations": "Standardized skill-tracking and training workflows are operational problems, not HR problems. Your team is well-positioned to build them.",
+          "pm": "AI rollout projects that skip the training workstream end up in permanent pilot mode. Build skill development into the project plan from day one.",
+          "admin": "You're often the first to learn a new tool and the last to get formal training. Push for structured learning time. Your fluency is the proof of concept."
+        },
+        "challenge": {
+          "steps": [
+            "Think about a tool or process your team adopted in the last year, AI or otherwise.",
+            "Open your company-approved AI tool and paste this prompt: <em>\"We recently adopted [tool or process name]. Help me design a 30-day skill-building plan for a team of [size] people that takes no more than 15 minutes per person per day. Include weekly milestones and one way to measure whether people are actually improving.\"</em>",
+            "Review the plan. Identify which week would be the hardest to sustain. That's where the real growth opportunity lives.",
+            "Share your 30-day plan outline in the group and call out which week you think teams would drop off."
+          ]
+        }
+      },
+      {
+        "title": "Enterprise AI buyers are gaining real leverage as the vendor market matures",
+        "source_url": "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/",
+        "body": "The AI vendor market is shifting in buyers' favor. The Wall Street Journal reported that even OpenAI's business product came in <em>42% below the company's own Q4 revenue target</em> in November, a sign that competition is working. For enterprise teams, this means better pricing, more options, and real negotiating power when it's time to choose or renew AI tools.",
+        "slants": {
+          "strategy": "A maturing AI vendor market means more leverage in negotiations and less risk of lock-in. Now is the time to revisit your AI procurement strategy.",
+          "leaders": "The market is stabilizing, which means your team has more time and more options than the hype cycle suggested. Use that breathing room to make smarter picks.",
+          "operations": "Vendor competition drives better pricing, more interoperability, and stronger SLAs. Use this window to negotiate terms that work for your stack.",
+          "pm": "AI tool evaluations can now include competitive bids with real teeth. Build a vendor comparison into your next procurement cycle.",
+          "admin": "More competition means more free tiers, better onboarding, and more responsive support. Test alternatives. The switching costs are lower than you think."
+        },
+        "challenge": {
+          "steps": [
+            "List the AI tools your team currently uses or has evaluated in the past six months.",
+            "Open your company-approved AI tool and paste this prompt: <em>\"Here are the AI tools my team uses: [list them]. For each one, name one competitor worth evaluating and one question I should ask the current vendor about pricing, data handling, or contract flexibility.\"</em>",
+            "Pick one tool where you've never compared alternatives and spend 10 minutes checking the competitor.",
+            "Share in the group: which tool on your list has the most room for a better deal?"
+          ]
+        }
+      }
+    ],
+    "homework": {
+      "title": "Tonight, let AI help you redesign your morning routine from scratch.",
+      "body": "Most morning routines were built by accident, one habit stacked on another over years. AI can help you look at yours with fresh eyes. Open your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+      "prompt": "\"Here's what my typical morning looks like from when I wake up to when I start work: [describe your current routine]. My fixed commitments are [list things you can't move, like a school drop-off or a commute]. I have [X] hours total. Redesign my morning to include [one thing you wish you had time for, like exercise, reading, or a calm breakfast], working backward from my fixed commitments. Show me my current routine and your suggested routine side by side.\"<br><br>That technique, <em>working backward from fixed commitments</em>, is called constraint-first planning. Instead of trying to find time for something new, you anchor to what can't move and let AI fill in the open spaces. It works for any schedule: a project plan with hard deadlines, a weekly calendar with recurring meetings, or a weekend with one obligation. Start with what's locked, and the breathing room becomes obvious."
+    }
   }
 }
