@@ -13191,5 +13191,75 @@
       "body": "Most morning routines were built by accident, one habit stacked on another over years. AI can help you look at yours with fresh eyes. Open your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
       "prompt": "\"Here's what my typical morning looks like from when I wake up to when I start work: [describe your current routine]. My fixed commitments are [list things you can't move, like a school drop-off or a commute]. I have [X] hours total. Redesign my morning to include [one thing you wish you had time for, like exercise, reading, or a calm breakfast], working backward from my fixed commitments. Show me my current routine and your suggested routine side by side.\"<br><br>That technique, <em>working backward from fixed commitments</em>, is called constraint-first planning. Instead of trying to find time for something new, you anchor to what can't move and let AI fill in the open spaces. It works for any schedule: a project plan with hard deadlines, a weekly calendar with recurring meetings, or a weekend with one obligation. Start with what's locked, and the breathing room becomes obvious."
     }
+  },
+  "2026-12-16": {
+    "intro": "Three things worth thinking about today: G20 leaders find early consensus on AI guardrails, bringing clarity that helps every planning team. AWS gives AI agents their own identity, removing a key compliance barrier to enterprise deployment. And new research finds 59% of enterprises have deployed AI, but only 25% have actually transformed how they work. Tonight's homework: let AI build you a stress-management toolkit that fits your actual day.",
+    "trends": [
+      {
+        "title": "Global AI rules are taking shape, and that's good news for planners",
+        "source_url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/14/the-need-for-ai-guardrails-brings-some-early-consensus-among-world-leaders-at-the-g20-summit/",
+        "body": "G20 leaders meeting in Miami found early consensus this weekend: AI needs guardrails. <em>Every major economy at the table acknowledged that AI governance is coming</em>, even as they differ on how to get there. The US-backed Carolina Principles favor existing regulators over new AI-specific bodies, and the UK is pushing for a formal global pact by next year's Manchester summit. For enterprise teams, the signal matters more than the specifics: plan for regulation, not around it.",
+        "slants": {
+          "strategy": "Regulatory direction is settling. Build your AI roadmap around upcoming guardrails, not in spite of them. Compliance readiness becomes a competitive advantage.",
+          "leaders": "Start the AI governance conversation with your team now, before regulation arrives. The organizations that have frameworks in place will adapt fastest.",
+          "operations": "Global AI governance standards mean your compliance and audit workflows will need an AI chapter. Starting early beats scrambling later.",
+          "pm": "AI governance requirements will show up in project scope and risk registers. Add a standing regulatory-landscape checkpoint to your AI project plans.",
+          "admin": "Your familiarity with compliance documentation and audit processes makes you a natural partner for the team building AI governance workflows."
+        },
+        "challenge": {
+          "steps": [
+            "Open your company-approved AI tool.",
+            "Paste this prompt: <em>\"G20 leaders just agreed that AI needs guardrails, with the US favoring existing regulators over new agencies. I work in [your role] at a large enterprise. What are three things my team should do now to prepare for AI regulation, before the rules are finalized?\"</em>",
+            "Read the response and pick the one action that could start this week.",
+            "Share your chosen action in the group: what's the simplest first step your team could take?"
+          ]
+        }
+      },
+      {
+        "title": "AI agents just got their own identity, and that unlocks enterprise deployment",
+        "source_url": "https://www.forbes.com/sites/janakirammsv/2026/12/14/aws-ends-2026-with-a-comeback-and-enters-2027-with-a-clean-ai-strategy/",
+        "body": "AWS's re:Invent 2026 delivered a headline that matters beyond the cloud world: <em>AI agents now get their own identity, built on existing security roles, with every action traceable and auditable</em>. The launch of IAM for Agents means each AI agent and sub-agent gets a unique, short-lived identity, ending borrowed human permissions. Companion launches include spending caps per user and natural-language policy enforcement. The compliance blocker just got an answer.",
+        "slants": {
+          "strategy": "Agent identity management turns 'we can't deploy AI agents yet' into 'here's how we govern them.' Update your AI deployment timeline.",
+          "leaders": "Your security and compliance teams now have tools to say yes to AI agents, not just no. Ask them what's changed in their assessment.",
+          "operations": "Agent-level traceability means you can audit AI actions the same way you audit human ones. That's the foundation for scaling AI in regulated environments.",
+          "pm": "AI agent governance infrastructure belongs in your project architecture discussions. It answers the 'who approved that action?' question before stakeholders ask it.",
+          "admin": "When AI agents have their own tracked identities, documenting what happened and who authorized it becomes straightforward. Your audit and records skills translate directly."
+        },
+        "challenge": {
+          "steps": [
+            "Think about one task your team currently does that could benefit from an AI agent working in the background: data gathering, report generation, or monitoring.",
+            "Open your company-approved AI tool and paste this prompt: <em>\"I want to explore whether an AI agent could handle [task]. What are the top three governance questions my organization would need to answer before deploying it, covering identity, permissions, and audit trails?\"</em>",
+            "Review the three governance questions and assess which ones your team could already answer today.",
+            "Share your task and your governance gaps in the group: where's your organization closest to being ready?"
+          ]
+        }
+      },
+      {
+        "title": "Most enterprises have deployed AI, but the ones transforming with it are pulling ahead",
+        "source_url": "https://www.wipro.com/newsroom/press-releases/2026/wipro-ai-proof-research-ai-moves-beyond-pilots-enterprise-transformation-remains-work-in-progress/",
+        "body": "Wipro's AI Proof survey of 1,241 enterprise leaders across nine markets found that <em>59% of enterprises have deployed AI, but only 25% have achieved end-to-end transformation</em>. The encouraging part: 72% say AI returns met or exceeded expectations, and 96% plan to increase spending in 2027. The gap between deploying AI and transforming with AI is where the competitive edge lives.",
+        "slants": {
+          "strategy": "Deployment isn't the finish line. The organizations pulling ahead are rethinking workflows from the ground up, not layering AI on top of old processes.",
+          "leaders": "Give one team the green light to redesign a workflow entirely around AI. Not just speed it up, but rethink the inputs, outputs, and decision points.",
+          "operations": "If your AI tools are running but your processes haven't changed, you're in the 59%, not the 25%. Pick one workflow and ask what it would look like if AI were built in from step one.",
+          "pm": "The jump from 'deployed' to 'transformed' is a change management challenge. It requires stakeholder alignment, new success metrics, and a willingness to retire old steps.",
+          "admin": "You see the full workflow: the handoffs, the bottlenecks, the workarounds nobody talks about. That perspective is exactly what AI transformation needs."
+        },
+        "challenge": {
+          "steps": [
+            "Pick one recurring workflow your team runs that already uses AI tools, even informally (drafting, reviewing, summarizing, analyzing).",
+            "Open your company-approved AI tool and paste this prompt: <em>\"Here's how my team currently handles [workflow]: [describe the steps briefly]. We already use AI for [specific step]. Redesign this workflow from scratch as if AI were a full team member from the start. Focus on what steps change, what gets eliminated, and where human judgment matters most.\"</em>",
+            "Compare the redesigned workflow to your current one. Identify the biggest gap between where you are and where you could be.",
+            "Share the before-and-after in the group: what's the one change that would have the most impact?"
+          ]
+        }
+      }
+    ],
+    "homework": {
+      "title": "Feeling the midweek weight? Let AI help you build a stress-management toolkit that actually fits your life.",
+      "body": "Generic advice like 'take a deep breath' rarely sticks because it ignores context. AI is better when you give it yours. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+      "prompt": "\"Here's what my typical workday looks like: [describe your schedule briefly]. The moments I feel the most stressed are usually [describe 2-3 triggers, like back-to-back meetings, unclear priorities, or end-of-day inbox overflow]. I have about [X] minutes of flexibility during the day. Build me a personalized stress-management toolkit with three techniques: one I can do in under 2 minutes between meetings, one for a 10-minute midday reset, and one for winding down after work. For each, explain why it works and how to make it a habit.\"<br><br>That technique, <em>giving AI your real constraints and triggers before asking for solutions</em>, is what turns generic wellness advice into something you'll actually use. It works for any self-improvement goal: fitness, focus, sleep. Start with what your day really looks like, and the recommendations get practical."
+    }
   }
 }
