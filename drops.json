@@ -13261,5 +13261,75 @@
       "body": "Generic advice like 'take a deep breath' rarely sticks because it ignores context. AI is better when you give it yours. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
       "prompt": "\"Here's what my typical workday looks like: [describe your schedule briefly]. The moments I feel the most stressed are usually [describe 2-3 triggers, like back-to-back meetings, unclear priorities, or end-of-day inbox overflow]. I have about [X] minutes of flexibility during the day. Build me a personalized stress-management toolkit with three techniques: one I can do in under 2 minutes between meetings, one for a 10-minute midday reset, and one for winding down after work. For each, explain why it works and how to make it a habit.\"<br><br>That technique, <em>giving AI your real constraints and triggers before asking for solutions</em>, is what turns generic wellness advice into something you'll actually use. It works for any self-improvement goal: fitness, focus, sleep. Start with what your day really looks like, and the recommendations get practical."
     }
+  },
+  "2026-12-17": {
+    "intro": "Three things worth your attention today: PwC finds 82% of executives say AI adoption is outpacing their governance, and 71% are rethinking investments because of it. The Qlik AI Council argues that in 2027, enterprise AI will be measured by the decisions it improves. And new research finds 42% of workers still haven't received organized AI training, widening the gap between who's ready and who's not. Tonight's homework: let AI build you a custom crossword puzzle about something you actually care about.",
+    "trends": [
+      {
+        "title": "Executives are recalibrating AI investments — and that's a sign of maturity",
+        "source_url": "https://www.pwc.com/us/en/about-us/newsroom/press-releases/december-2026-c-suite-outlook.html",
+        "body": "PwC's December C-Suite Outlook finds that <em>82% of executives say AI adoption is advancing faster than their governance capabilities</em>, and 71% are reconsidering AI investments because of regulatory uncertainty. This isn't retreat — it's recalibration. The organizations getting it right are bringing policy, technology, risk, and operations leaders together to build governance that can keep pace with deployment.",
+        "slants": {
+          "strategy": "Regulatory uncertainty doesn't mean pause. It means your AI roadmap needs built-in governance milestones so you can accelerate confidently when the rules crystallize.",
+          "leaders": "Bring your cross-functional leaders into AI planning now — technology, risk, compliance, finance. The organizations where only IT owns AI strategy are the ones stalling.",
+          "operations": "If your AI governance is a checklist someone fills out after deployment, it's already behind. Build governance into the workflow, not after it.",
+          "pm": "AI projects with governance baked into the timeline ship with fewer surprises. Add a governance review to every major milestone, not just the final sign-off.",
+          "admin": "When leadership asks 'who approved this AI workflow?' the documentation you maintain is the answer. Your records work is governance work."
+        },
+        "challenge": {
+          "steps": [
+            "Open your company-approved AI tool.",
+            "Paste this prompt: <em>\"My organization is deploying AI tools faster than we're updating our governance frameworks. I work in [your role]. Give me a five-question governance health check I can run on any AI initiative in 15 minutes — covering accountability, data quality, compliance, transparency, and risk.\"</em>",
+            "Pick one question from the health check and mentally run it against an AI initiative you know about.",
+            "Share your chosen question and what it revealed in the group."
+          ]
+        }
+      },
+      {
+        "title": "In 2027, AI gets measured by the decisions it improves",
+        "source_url": "https://globenewswire.com/news-release/2026/12/16/3422567/0/en/qlik-ai-council-in-2027-enterprise-ai-will-be-judged-by-the-decisions-it-improves.html",
+        "body": "The Qlik AI Council's latest outlook argues that <em>enterprise AI will be judged by the quality of decisions it supports, not the volume of models deployed</em>. Their call to action: invest in agent-ready data, risk-based oversight, and decision-quality metrics. The shift matters because it moves the conversation from 'how much AI do we have?' to 'is our AI making us smarter?'",
+        "slants": {
+          "strategy": "If your AI metrics are still adoption rates and cost savings, you're measuring inputs. The leading indicator is whether strategic decisions are getting sharper.",
+          "leaders": "Ask your team a new question at the next review: 'What decision did AI help us make better this quarter?' If nobody can answer, the investment isn't landing yet.",
+          "operations": "Decision-quality metrics need clean, governed data flowing into the right tools at the right time. Your data pipelines are the foundation this whole shift rests on.",
+          "pm": "Project success criteria for AI initiatives should include a decision-quality outcome — not just 'delivered on time.' Define what 'better decisions' looks like before launch.",
+          "admin": "You already track outcomes: what got approved, what got flagged, what fell through the cracks. That institutional memory is exactly what decision-quality measurement needs."
+        },
+        "challenge": {
+          "steps": [
+            "Think of one decision your team makes regularly — a resource allocation, a vendor choice, a process change, a priority call.",
+            "Open your company-approved AI tool and paste this prompt: <em>\"My team makes this decision regularly: [describe the decision]. Right now we base it on [describe current inputs — reports, gut feel, historical data, etc.]. Design a simple scorecard with 3–4 metrics we could track monthly to measure whether this decision is improving over time.\"</em>",
+            "Review the scorecard. Does it capture what actually matters, or is it measuring the easy stuff?",
+            "Share the decision and your scorecard draft in the group — what would better measurement change?"
+          ]
+        }
+      },
+      {
+        "title": "The AI training gap is becoming a career gap",
+        "source_url": "https://www.fairplaytalks.com/2026/12/15/ai-training-divide-risks-creating-a-two-tier-workforce-as-four-in-10-workers-miss-out/",
+        "body": "A new cross-country survey finds that <em>42% of workers received no organized AI training in the past three months</em>. And the gap isn't random: earlier research found that 78% of executives had employer-offered AI training, compared with just 20% of hourly workers. The divide isn't about who wants to learn — it's about who gets the opportunity.",
+        "slants": {
+          "strategy": "If your AI strategy assumes people will figure out the tools on their own, you're building a two-tier workforce. Structured training is a strategy input, not an HR afterthought.",
+          "leaders": "Look at who on your team has had formal AI training and who hasn't. The gap is probably wider than you think — and closing it is one of the highest-leverage moves you can make.",
+          "operations": "Standardized training ensures your team applies AI tools consistently, not just where someone happened to explore on their own. Consistency is an ops outcome.",
+          "pm": "Project risk registers should include 'team AI readiness.' Untrained teams adopt tools slower and generate more rework. It's a deliverable risk, not a nice-to-have.",
+          "admin": "If you haven't had formal AI training yet, advocate for it. The data says you're not alone — and the people who get trained first gain a compounding advantage."
+        },
+        "challenge": {
+          "steps": [
+            "Take two minutes to honestly answer: when was the last time you received organized AI training — not self-exploration, but a structured session?",
+            "Open your company-approved AI tool and paste this prompt: <em>\"I work as a [your role] and I'd rate my AI skills as [beginner/intermediate/advanced]. Build me a 30-day personal AI learning plan with one small action per week. Each action should take under 30 minutes and teach me something I can use the same day. Focus on practical skills, not theory.\"</em>",
+            "Pick the first week's action and try it today.",
+            "Share your learning plan and your starting skill level in the group — no judgment, just honesty about where you're starting."
+          ]
+        }
+      }
+    ],
+    "homework": {
+      "title": "Tonight, let AI build you a custom crossword puzzle about something you actually care about.",
+      "body": "Crossword puzzles are more fun when the clues are personal. AI can generate a themed puzzle in seconds — about your industry, your favorite show, your hobby, or anything else you'd actually enjoy solving. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+      "prompt": "\"Build me a crossword puzzle with 10–15 clues themed around [your topic — e.g., 'project management,' 'the Marvel Cinematic Universe,' '90s hip-hop,' 'coffee brewing methods']. Make the clues clever but fair — no obscure trivia, just satisfying 'aha' moments. Include a mix of easy and medium-difficulty clues. Present it as a numbered grid I can solve on paper or screen, with the clue list below it. Put the answer key at the very end, clearly separated.\"<br><br>That technique — <em>giving AI a creative format and a personal topic</em> — is useful beyond puzzles. It works for generating custom quizzes for your team, themed icebreakers for meetings, or study guides that actually hold your attention."
+    }
   }
 }
