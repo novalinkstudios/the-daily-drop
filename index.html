@@ -980,6 +980,73 @@
      Key format: "YYYY-MM-DD"
      ════════════════════════════════════════════════════════════════ */
   const DROPS = {
+  "2026-12-18": {
+      intro: "Friday's three: OpenAI's latest data shows the gap between AI-leading and typical organizations doubled in six months. Google just made AI agents free for everyone, raising the floor on what people expect from their tools. And Cisco just committed $9 million to an agentic AI research consortium led by a Turing Award winner, a clear signal that the networking giant is building the science underneath the agent tools everyone is racing to deploy. Tonight's homework: let AI help you finally fix that thing in your house that's been bugging you.",
+      trends: [
+        {
+          title: "The AI adoption gap doubled in six months, and that's a planning signal",
+          body: "OpenAI's December Enterprise Signals report shows the gap between its top-performing enterprises and typical ones <em>widened from 4.9\u00d7 to 8.1\u00d7 in just six months</em>. The top firms have shifted to agentic products for 76% of their output, up from 38% in May. Every tier is growing, and the leaders are showing the rest of the field what's possible.",
+          slants: {
+            strategy: "If your team is still in exploratory mode, the leading organizations aren't waiting. Map where you are on the adoption curve and pick one workflow to move from pilot to production this quarter.",
+            leaders: "The differentiator is how deeply AI is embedded in daily work. Ask your team: are we using AI to explore, or to operate?",
+            operations: "Agentic workflows are where the acceleration is happening. Identify one repetitive operational process that could run as an AI agent workflow, not just an AI-assisted one.",
+            pm: "Project plans that treat AI as an add-on tool will fall further behind plans that build AI into the workflow from the start. Revisit your 2027 project templates.",
+            admin: "You don't need to be at a frontier firm to start building the habits that define one. Pick one daily task and try running it through AI every day this week."
+          },
+          challenge: {
+            steps: [
+              "Think about how your team uses AI today: is it occasional (search, drafting) or embedded in a daily workflow?",
+              "Open your company-approved AI tool and paste this prompt: <em>\"My team currently uses AI for [list your uses]. Based on what leading organizations are doing, what's the next level of AI integration we should aim for? Give me three specific steps to get there, ranked by impact.\"</em>",
+              "Pick the highest-impact step and write down what you'd need to try it next week.",
+              "Share your current AI usage level and your chosen next step in the group."
+            ]
+          }
+        },
+        {
+          title: "Free AI agents for everyone changes what employees expect at work",
+          body: "Google began rolling out its Gemini agent at no cost this week in the US, Canada, Australia, and South Korea. Think bigger than a chatbot: it's <em>a proactive agent that works across Gmail, Calendar, Drive, and the web in one continuous conversation</em>, handling tasks like scheduling, research, and email management. When a tool like this is free for personal use, it sets a new baseline: employees who use it at home will wonder why work tools are still harder to use.",
+          slants: {
+            strategy: "Free consumer AI agents accelerate public AI fluency. Your planning assumptions about stakeholder and customer AI literacy need updating.",
+            leaders: "Your team members are about to get more AI-capable on their own time. Channel that energy by giving them structured ways to bring those skills to work.",
+            operations: "When personal AI agents handle scheduling and email triage for free, the operational workflows that still require manual coordination start to look outdated.",
+            pm: "Stakeholder expectations for AI-assisted project management are about to rise. Get ahead by piloting one AI-driven workflow in your next project cycle.",
+            admin: "A free AI agent that manages your personal calendar and email is worth trying this weekend. The skills transfer directly to work, and you'll be ahead of the curve."
+          },
+          challenge: {
+            steps: [
+              "If you haven't tried a free AI agent yet, open Google's Gemini (gemini.google.com), ChatGPT, or Claude in your browser.",
+              "Try this prompt: <em>\"Here are three things on my plate this week at work: [list them, keeping details non-confidential]. Help me prioritize them by impact and urgency, then suggest one task you could help me draft or research right now.\"</em>",
+              "Follow through on the AI's suggestion for one task. Notice how it feels to delegate the first draft.",
+              "Share in the group: what did you delegate, and was the result usable or did it need significant editing?"
+            ]
+          }
+        },
+        {
+          title: "Cisco commits $9 million to agentic AI research, betting on reinforcement learning's next chapter",
+          body: "Cisco committed CAD $9 million this week to launch an agentic AI research consortium with the University of Alberta, <em>naming Turing Award winner Richard Sutton as its inaugural director</em>. The Cisco-University of Alberta Consortium for Agentic Research will fund roughly 16 projects in its first year, spanning safe agent behavior, real-time network management via AI, and continual learning systems. The signal for practitioners: Cisco is investing in the science underneath the agent tools everyone is racing to deploy.",
+          slants: {
+            strategy: "Cisco is betting that the next wave of enterprise AI depends on agents that learn continuously and adapt in real time. Factor agentic research maturity into your AI vendor evaluation criteria.",
+            leaders: "When a company names a Turing Award winner to direct AI research, it signals a long-term strategic commitment. Watch which vendors invest in foundational research versus feature marketing.",
+            operations: "Agentic AI that manages networks in real time is coming. Start documenting the operational decisions your team makes manually today. Those are the first candidates for agent automation tomorrow.",
+            pm: "Real-time AI network management and safe agent behavior are research priorities, not production features yet. Keep timelines realistic, but start building requirements now for when these capabilities arrive.",
+            admin: "Cisco's investment in safe agent behavior matters for support teams. The more AI agents enter your environment, the more critical it becomes to understand how they're governed. Ask your vendor about agent safety controls at your next renewal."
+          },
+          challenge: {
+            steps: [
+              "Think about one operational process in your area that involves monitoring something in real time, like a dashboard, a queue, or an inbox.",
+              "Open your company-approved AI tool and try this prompt: <em>\"I spend [X minutes/hours per day] monitoring [system or process]. Describe what an AI agent would need to know to handle the routine monitoring for me and only flag me when something is unusual. List the rules it would need.\"</em>",
+              "Review the rules. Notice which ones you can articulate clearly (those are automatable first) and which ones rely on gut feeling (those need human oversight longer).",
+              "Share one monitoring task you'd delegate to an agent and the first rule you'd give it in the group."
+            ]
+          }
+        }
+      ],
+      homework: {
+        title: "Something in your home that's been broken or annoying for weeks? Tonight, let AI walk you through fixing it.",
+        body: "Most small home repairs are simpler than they look, and you just need the right diagnosis first. AI is surprisingly good at narrowing down what's wrong before telling you what to do. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+        prompt: "\"Something in my home has been bugging me: [describe it, like a door that sticks, a faucet that drips, a wall with a small crack, or a toilet that runs]. I have [basic tools you own, or none]. Before you tell me how to fix it, ask me five diagnostic questions to figure out exactly what's causing the problem. Then give me a step-by-step fix based on my answers, with a difficulty rating and an honest assessment of whether I should DIY or call someone.\"<br><br>That technique, <em>asking AI to diagnose before it prescribes</em>, is called diagnostic prompting. It works for any troubleshooting task: a car making a weird noise, a computer running slow, even a recipe that keeps failing. When you let AI narrow the problem first, the solution actually fits."
+      }
+    },
   "2026-12-17": {
       intro: "Three things worth your attention today: PwC finds 82% of executives say AI adoption is outpacing their governance, and 71% are rethinking investments because of it. The Qlik AI Council argues that in 2027, enterprise AI will be measured by the decisions it improves. And new research finds 42% of workers still haven't received organized AI training, widening the gap between who's ready and who's not. Tonight's homework: let AI build you a custom crossword puzzle about something you actually care about.",
       trends: [
