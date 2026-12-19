@@ -13401,5 +13401,75 @@
       "body": "Most small home repairs are simpler than they look, and you just need the right diagnosis first. AI is surprisingly good at narrowing down what's wrong before telling you what to do. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
       "prompt": "\"Something in my home has been bugging me: [describe it, like a door that sticks, a faucet that drips, a wall with a small crack, or a toilet that runs]. I have [basic tools you own, or none]. Before you tell me how to fix it, ask me five diagnostic questions to figure out exactly what's causing the problem. Then give me a step-by-step fix based on my answers, with a difficulty rating and an honest assessment of whether I should DIY or call someone.\"<br><br>That technique, <em>asking AI to diagnose before it prescribes</em>, is called diagnostic prompting. It works for any troubleshooting task: a car making a weird noise, a computer running slow, even a recipe that keeps failing. When you let AI narrow the problem first, the solution actually fits."
     }
+  },
+  "2026-12-19": {
+    "intro": "Saturday's three: The U.S. government launched a national hub to track how AI is changing American jobs — and the first finding is reassuring. The AI tool market hit a consolidation milestone this week, signaling that the landscape is maturing. And four states sued major AI companies for safety accountability, raising the bar on what vendors need to prove. Tonight's homework: pick a country you've never visited and let AI be your guide for the evening.",
+    "trends": [
+      {
+        "title": "The U.S. is building data infrastructure to understand how AI changes work",
+        "source_url": "https://fedscoop.com/labor-white-house-ai-workforce-hub/",
+        "body": "The Labor Department and the White House launched the SI Workforce Hub this week — <em>a national data center backed by more than 40 partners</em> including OpenAI, Google, Microsoft, Nvidia, and Anthropic. Its first analysis finds that AI is reshaping American jobs more than eliminating them, pointing to growth in data center operations, business transformation roles, and AI-adjacent entrepreneurship. The hub will draw on data from the Bureau of Labor Statistics, the Census Bureau, and NIST to provide ongoing workforce impact tracking.",
+        "slants": {
+          "strategy": "Workforce planning just got better data inputs. Use the hub's findings to pressure-test your assumptions about which roles AI will change and how.",
+          "leaders": "The first finding — transformation over elimination — is a message worth sharing with your team. It reframes AI from a threat into a shift your people can prepare for.",
+          "operations": "Data center operations and AI infrastructure management are growing job categories. If you're planning headcount, factor in the roles AI creates, not just the ones it changes.",
+          "pm": "Project staffing models for AI-heavy initiatives should reflect the emerging skill categories the hub is tracking. Revisit your role definitions for 2027 planning.",
+          "admin": "The hub's focus on tracking job transformation — not just job loss — validates what many of you already see: AI is changing how work gets done, not whether it gets done."
+        },
+        "challenge": {
+          "steps": [
+            "Pick a role on your team — yours or someone else's — that you think AI will affect most in the next year.",
+            "Open your company-approved AI tool and paste this prompt: <em>\"The role of [job title] at a large enterprise is likely to shift as AI becomes more embedded in daily work. List the top 3 tasks in this role that AI will likely take over, and the top 3 skills that become more valuable because of AI. For each skill, suggest one way to start building it this quarter.\"</em>",
+            "Compare the AI's answer to your own assumptions. Where did they match, and where did AI surface something you hadn't considered?",
+            "Share your role, the surprise skill, and your plan to build it in the group."
+          ]
+        }
+      },
+      {
+        "title": "AI tool consolidation is accelerating — and that's a signal for enterprise buyers",
+        "source_url": "https://www.unite.ai/replit-acquires-cline-to-expand-enterprise-ai-deployment-options/",
+        "body": "Replit acquired Cline, the open-source AI coding agent with <em>more than 15 million downloads</em>, in an all-stock deal valued near $110 million — one of two AI tool acquisitions announced the same day. The pattern matters more than any single deal: after two years of AI tool proliferation, the market is consolidating. Startups are being absorbed into larger platforms, and enterprise buyers are getting fewer, more capable choices instead of an overwhelming menu of experiments.",
+        "slants": {
+          "strategy": "Market consolidation signals that AI tooling is maturing. Long-term platform bets are getting safer as the surviving vendors prove durability and scale.",
+          "leaders": "When the AI tool market stabilizes, training investments last longer. The skills your team builds on a consolidated platform are less likely to be stranded when a startup folds.",
+          "operations": "Fewer vendors means simpler integration, fewer contracts, and more standardized support. If you've been managing a sprawl of AI tool trials, consolidation is working in your favor.",
+          "pm": "Tool selection decisions get clearer when the market matures. If a vendor choice has been stalled by too many options, revisit it — the shortlist just got shorter.",
+          "admin": "Consolidated platforms tend to have better documentation, training resources, and enterprise support. The tools you'll use next year should be easier to learn than last year's experiments."
+        },
+        "challenge": {
+          "steps": [
+            "Make a quick list of every AI tool your team has tried, tested, or talked about in the past six months.",
+            "Open your company-approved AI tool and paste this prompt: <em>\"My team has experimented with these AI tools: [list them]. Help me evaluate which ones are most likely to still be supported and improving in 12 months. For each, rate its market position as 'established platform,' 'growing but independent,' or 'acquisition risk.' Then recommend which 1–2 we should standardize on and why.\"</em>",
+            "Review the assessment. Does your team's current tool usage align with where the market is heading?",
+            "Share your tool list and your consolidation plan in the group."
+          ]
+        }
+      },
+      {
+        "title": "Four states are suing AI companies for safety accountability — and that raises the bar for everyone",
+        "source_url": "https://opb.org/article/2026/12/16/states-sue-openai-meta-anthropic-and-chinese-ai-firms-over-safety/",
+        "body": "A bipartisan coalition of four U.S. states — Rhode Island, Kentucky, New Mexico, and New Hampshire — filed suit this week against OpenAI, Meta, Anthropic, Google, and several Chinese AI companies. They're demanding <em>independent safety audits before high-risk AI models are released</em>, along with whistleblower protections and dedicated computing for safety research. Whether or not the suit succeeds, it sets a new expectation: AI vendors should be able to prove their models are safe, not just claim it.",
+        "slants": {
+          "strategy": "Add independent safety testing to your AI vendor evaluation criteria. The bar for what counts as 'enterprise-ready' just moved up.",
+          "leaders": "When your team brings an AI vendor proposal, ask a new question: 'Can this vendor demonstrate independent safety testing?' The answer reveals a lot about their maturity.",
+          "operations": "Safety accountability requirements will flow down to procurement and compliance checklists. Start documenting your AI vendors' safety practices now, before it's mandatory.",
+          "pm": "AI project risk assessments should include vendor safety posture. A vendor that can show independent testing is a lower-risk partner for high-stakes deployments.",
+          "admin": "If you manage vendor documentation or procurement records, add a safety practices section to your AI vendor files. That documentation will matter as standards tighten."
+        },
+        "challenge": {
+          "steps": [
+            "Think of one AI tool or vendor your organization uses or is evaluating.",
+            "Open your company-approved AI tool and paste this prompt: <em>\"I'm evaluating the safety practices of an AI vendor for enterprise use. Write me a 5-question safety due diligence checklist I can send to any AI vendor. Cover independent testing, incident disclosure, data handling, model updates, and accountability. Keep each question specific enough that a vague answer would be a red flag.\"</em>",
+            "Read the checklist and pick the one question you think would be hardest for most vendors to answer well.",
+            "Share your hardest question in the group — and what you think a strong answer would look like."
+          ]
+        }
+      }
+    ],
+    "homework": {
+      "title": "Saturday night, armchair travel. Pick a country you've never visited and let AI be your guide for the evening.",
+      "body": "You don't need a passport to explore. AI can walk you through a country's food, customs, music, and unwritten rules in a way that's more interesting than a travel brochure and more honest than a Wikipedia page. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+      "prompt": "\"I want to spend 20 minutes learning about [country]. Don't give me the tourist version. Walk me through: (1) One meal a local family would actually eat on a weeknight — with a recipe I could try. (2) Three social customs that would surprise a first-time visitor. (3) One piece of music or one artist that captures something real about the culture. (4) The single most important thing to know if I ever visit — the kind of thing a guidebook wouldn't tell me.\"<br><br>The technique here: <em>asking AI to cover a topic from multiple angles in one prompt</em> gets you a richer, more connected answer than asking four separate questions. It works for any deep-dive — researching a neighborhood before moving, understanding a new industry, or preparing for a conversation with someone whose background is different from yours."
+    }
   }
 }
