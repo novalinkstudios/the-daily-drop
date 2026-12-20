@@ -13471,5 +13471,77 @@
       "body": "You don't need a passport to explore. AI can walk you through a country's food, customs, music, and unwritten rules in a way that's more interesting than a travel brochure and more honest than a Wikipedia page. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
       "prompt": "\"I want to spend 20 minutes learning about [country]. Don't give me the tourist version. Walk me through: (1) One meal a local family would actually eat on a weeknight — with a recipe I could try. (2) Three social customs that would surprise a first-time visitor. (3) One piece of music or one artist that captures something real about the culture. (4) The single most important thing to know if I ever visit — the kind of thing a guidebook wouldn't tell me.\"<br><br>The technique here: <em>asking AI to cover a topic from multiple angles in one prompt</em> gets you a richer, more connected answer than asking four separate questions. It works for any deep-dive — researching a neighborhood before moving, understanding a new industry, or preparing for a conversation with someone whose background is different from yours."
     }
+  },
+  "2026-12-20": {
+    "intro": "Sunday's three: AI is measurably raising productivity in exposed industries — but those gains aren't reaching paychecks yet. The EU just proposed that only humans, not algorithms, can make the call to fire someone. And Gartner warns that physical infrastructure bottlenecks are about to force real strategic tradeoffs for AI deployments. Tonight's homework: let AI help you plan the coziest winter evening you can imagine.",
+    "trends": [
+      {
+        "title": "AI is raising productivity — but the gains aren't showing up in paychecks",
+        "source_url": "https://anthropic.com/research/economic-index-december-2026-report",
+        "body": "Anthropic's December 2026 Economic Index found that <em>productivity in AI-exposed industries rose roughly 20% since late 2022, compared with 3% elsewhere</em>. Among workers in highly exposed jobs, 84% now say AI has boosted their output \"a lot\" or \"enormously\" — up from 73% just six months earlier. But the report's other finding is harder to celebrate: those productivity gains haven't translated into comparable pay growth. The value is being created. The question is who captures it.",
+        "slants": {
+          "strategy": "This is your signal to get ahead of the value-distribution question before the board asks it.",
+          "leaders": "If your team's output is climbing but compensation isn't keeping pace, retention risk is building quietly — address it before your best people notice first.",
+          "operations": "The 20% productivity jump means your capacity assumptions from last year are probably wrong. Time to rebaseline.",
+          "pm": "Faster delivery timelines are real — but only if you've actually retimed your plans around the new pace.",
+          "admin": "Your efficiency gains are showing in the numbers. Make sure leadership sees your contribution, not just the tool's."
+        },
+        "challenge": {
+          "steps": [
+            "Think of a deliverable you produce regularly — a report, a summary, a plan. Pick one that doesn't contain confidential information.",
+            "Open your company-approved AI tool and paste in a recent version of that deliverable.",
+            "Add this prompt: <em>\"How long would it take a skilled professional to produce this from scratch without AI? How long with AI? What's the most valuable human judgment in this document that AI couldn't replace?\"</em>",
+            "Read the answer and write down the one insight that surprised you most.",
+            "Share that insight in the group — what did it reveal about where your real value sits?"
+          ]
+        }
+      },
+      {
+        "title": "The EU just said only humans can make the call to fire",
+        "source_url": "https://www.techrepublic.com/article/news-eu-quality-jobs-act-automated-firing-emea/",
+        "body": "On December 15, the European Commission proposed the Quality Jobs Act — a draft law that would <em>ban algorithms from making dismissal or serious disciplinary decisions</em>. AI can inform, but a human must decide. The package also includes a right to disconnect: employees could ignore work messages outside their hours without penalty. It's a proposal, not law yet, but the direction is clear. Governments are drawing a line between AI that assists and AI that governs.",
+        "slants": {
+          "strategy": "Whether or not this law reaches your geography, the principle will — plan your AI governance around human-in-the-loop decisions now.",
+          "leaders": "This is an opportunity to set the standard early: make \"a human always decides\" your team's operating principle for consequential calls.",
+          "operations": "Audit your automated workflows for any that trigger actions with real consequences — approvals, escalations, access changes — and confirm a human is in the loop.",
+          "pm": "If your project involves automating any decision that affects people's roles or assignments, build the human review step into the plan from day one.",
+          "admin": "You already know that context matters more than data points in personnel decisions. This regulation confirms what you've always practiced."
+        },
+        "challenge": {
+          "steps": [
+            "Think about one process in your team where an algorithm or automated system influences a decision about people — scheduling, performance scoring, workload assignment, or anything similar.",
+            "Open a note and answer this question: <em>\"If this system made an error, who would catch it, and how quickly?\"</em>",
+            "Write down whether the answer satisfies you. If it doesn't, note one change that would fix it.",
+            "Share your one-change answer in the group."
+          ]
+        }
+      },
+      {
+        "title": "AI infrastructure shortages are about to force real tradeoffs",
+        "source_url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-17-gartner-says-ai-infrastructure-shortages-will-force-enterprises-to-rethink-where-and-how-workloads-are-deployed",
+        "body": "Gartner warned on December 17 that <em>by end of 2027, up to 50% of enterprises running AI inference applications will have deferred, descoped, or relocated at least one deployment</em> because of capacity constraints in their preferred cloud region. This isn't a future risk — 30% of enterprises in constrained regions are already making unplanned changes. The bottleneck for AI adoption is no longer just skills or strategy. It's physical infrastructure.",
+        "slants": {
+          "strategy": "Your AI roadmap needs a resource-availability column. A brilliant strategy means nothing if the compute isn't there when you need it.",
+          "leaders": "Start asking your technology partners hard questions about capacity guarantees — the teams that lock in resources early will have the advantage.",
+          "operations": "If you're planning an AI rollout for 2027, start the infrastructure conversation now. Lead times are measured in quarters, not weeks.",
+          "pm": "Add infrastructure availability as a risk line item in every AI project plan — it's the new dependency that most timelines don't account for.",
+          "admin": "When teams hit deployment delays, the root cause might not be technical. Knowing that infrastructure is part of the picture helps you ask smarter questions."
+        },
+        "challenge": {
+          "steps": [
+            "Open your company-approved AI tool.",
+            "Paste this prompt: <em>\"I'm planning an AI-related project at a large enterprise. What are the top 5 questions I should ask our IT or cloud team about infrastructure readiness before we commit to a timeline?\"</em>",
+            "Read the list and pick the one question you hadn't thought to ask.",
+            "Write that question down and bring it to your next project planning conversation.",
+            "Share the question in the group — what blind spot did it reveal?"
+          ]
+        }
+      }
+    ],
+    "homework": {
+      "title": "Sunday night, cozy up. Let AI help you plan the perfect winter evening.",
+      "body": "It's December, it's dark early, and you deserve something warm. Open your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity) and try this:",
+      "prompt": "\"I want to plan the coziest possible evening at home this week. I have about 3 hours. Give me three options ranked by effort level — one that takes almost no prep, one that's a small project, and one that's a full experience. For each, include food or drink, something to watch or listen to, and one small touch that makes it feel intentional.\"<br><br>That ranking technique — <em>give me options ranked by a specific criterion</em> — works for any decision, big or small."
+    }
   }
 }
