@@ -13684,5 +13684,78 @@
       "body": "Everyone has an older relative with stories worth saving — the kind that only come out at the right moment with the right question. AI is surprisingly good at generating those questions when you tell it who you're talking to. Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
       "prompt": "\"I want to have a meaningful conversation with [describe the person: my grandmother, my uncle, my dad — and one or two things you know about their life, like where they grew up, what they did for work, or an era they lived through]. Generate 8 open-ended interview questions that would draw out stories I've probably never heard. Make the questions specific enough to spark a real memory — not generic prompts like 'tell me about your childhood.' Then give me 2 gentle follow-up questions I can use when they start telling a story, to help them go deeper without interrupting the flow.\"<br><br>That technique — <em>giving AI context about your audience so it can generate better questions</em> — is called interview prompting. It works because a good question is shaped by what you already know about the person. Try it at work too: next time you're prepping for a one-on-one, a user interview, or a stakeholder call, tell AI who you're meeting and what you need to learn."
     }
+  },
+  "2026-12-23": {
+    "intro": "Wednesday's three: Congress just passed the first standalone AI chip export law — unanimously. McKinsey's latest data shows companies redesigning work around AI capture twice the enterprise value. And IBM's 2027 outlook says AI spending is rising fast, but foundations will decide who wins. Tonight's homework: let AI help you write a few song lyrics about something only you would write about.",
+    "trends": [
+      {
+        "title": "Congress just passed AI chip export controls unanimously — and that's a planning signal",
+        "source_url": "https://www.kpbs.org/news/science-technology/2026/12/21/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres-whats-in-the-bill",
+        "body": "The House voted <em>331–0</em> on Saturday to pass the Export Controls Modernization Act, sending the first standalone AI chip export law to the president's desk. The bill restricts advanced chip exports, requires location verification on chips sold abroad, and extends controls to cloud-based compute access. When both parties agree this fast on AI policy, it means compute access is now a first-order planning variable — not just a procurement detail.",
+        "slants": {
+          "strategy": "Factor compute access into your 2027 plans. Cloud pricing and GPU availability are now policy-dependent variables, and that changes how you model AI costs.",
+          "leaders": "Use this as a prompt to ask your IT and procurement teams how exposed your AI roadmap is to chip supply shifts — before budget season closes.",
+          "operations": "If your workflows depend on specific cloud GPU instances, now is the time to map your vendor's supply commitments and build contingencies.",
+          "pm": "Any AI project with a hardware or cloud-compute dependency just got a new risk line to track in your project plan.",
+          "admin": "Procurement documentation for AI tools and services may need a new compliance layer — staying ahead of the paperwork puts you in a strong position."
+        },
+        "challenge": {
+          "steps": [
+            "Open a blank document and list the AI tools and services your team uses today — anything cloud-based counts.",
+            "Next to each one, note whether it runs on cloud infrastructure, on-premise hardware, or you're not sure.",
+            "Open your company-approved AI tool and paste this prompt: <em>\"I manage a team that uses these AI-powered tools: [your list]. What three questions should I ask our IT or procurement team about compute supply risk heading into 2027?\"</em>",
+            "Pick the most relevant question from the response and bring it to your next planning conversation.",
+            "Share which question surprised you most in the group."
+          ]
+        }
+      },
+      {
+        "title": "The 2x value gap: companies redesigning work around AI are pulling ahead",
+        "source_url": "https://www.tribuneindia.com/news/business/ai-transformation-likely-to-accelerate-as-companies-shift-from-adoption-to-enterprise-wide-value-creation-report/",
+        "body": "McKinsey's latest enterprise AI analysis makes the gap concrete: <em>organizations that redesign operations around AI are roughly twice as likely to report meaningful enterprise value</em> as those that layer AI onto existing workflows. The study also found that leaders with highly AI-fluent teams were <em>3.9 times more likely to capture that value</em>. The difference isn't which tools you buy — it's whether you rebuild the work itself.",
+        "slants": {
+          "strategy": "The highest-value planning question for 2027 isn't \"what AI tools do we need?\" — it's \"which processes should we redesign first?\"",
+          "leaders": "Pick one team process and give that team permission to redesign it from scratch with AI as a starting assumption — the results will make the case for doing it elsewhere.",
+          "operations": "Your SOPs were written before these tools existed. The ones you redesign will outperform the ones you merely automate.",
+          "pm": "Process-mapping before tool selection is now the move that separates high-ROI AI projects from expensive experiments.",
+          "admin": "You know where the real bottlenecks live. That operational knowledge makes you the person who can say which workflows are worth rebuilding."
+        },
+        "challenge": {
+          "steps": [
+            "Pick one process you own or participate in regularly — a report, a review cycle, a recurring deliverable.",
+            "In a blank document, write two headings: <em>\"How it works now\"</em> and <em>\"How it would work if AI were a team member from day one.\"</em>",
+            "Under the first heading, list the current steps (keep it to 5–7).",
+            "Under the second heading, rewrite those steps assuming your company-approved AI tool handles drafts, summaries, and pattern-matching — but you handle judgment, decisions, and relationships.",
+            "Compare the two versions. Where are the biggest time savings and quality improvements?",
+            "Share your before-and-after in the group."
+          ]
+        }
+      },
+      {
+        "title": "AI spending is climbing for 2027 — and the winners are investing in foundations first",
+        "source_url": "https://www.ibm.com/think/news/ai-tech-trends-predictions-2027",
+        "body": "IBM's 2027 outlook, surveying <em>over 1,000 executives across 24 countries</em>, projects AI token expenditures will rise roughly 50% next year. But Forrester's budget planning research delivers the sharper point: the organizations that outperform won't be those that spend the most on AI — they'll be the ones that invest in <em>trusted data, strong governance, and organizational readiness</em> first.",
+        "slants": {
+          "strategy": "Your 2027 AI budget should include a line for data quality and process readiness — not just licenses and compute.",
+          "leaders": "Before approving new AI spend, ask your team: do we have the data infrastructure and readiness to get value from what we already have?",
+          "operations": "Clean, well-structured data is the unglamorous work that makes every AI tool more effective. Advocate for it in budget season.",
+          "pm": "Build data-readiness milestones into AI project plans the same way you build testing milestones into software projects.",
+          "admin": "You're often the person who keeps data organized and accurate. That work is about to matter more than it ever has."
+        },
+        "challenge": {
+          "steps": [
+            "Think about one AI tool or project your team is using — or planning to use — in 2027.",
+            "Open your company-approved AI tool and try this prompt: <em>\"We're planning to use AI for [your use case]. What three foundational things — data quality, governance, or team readiness — should we have in place before we invest more in the tool itself? Be specific and practical.\"</em>",
+            "Read the response and identify one foundation that's missing or weak in your current setup.",
+            "Share that one gap — and your first step to close it — in the group."
+          ]
+        }
+      }
+    ],
+    "homework": {
+      "title": "Tonight, let AI help you write a few song lyrics about something only you would write about.",
+      "body": "You don't need to play an instrument or carry a tune — the fun is in finding the right words. Tonight, try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+      "prompt": "\"I want to write song lyrics about [something personal — a place you miss, a habit you can't break, the feeling of a specific moment]. Start by writing one verse and one chorus in a [genre] style. Then tell me what you chose and why, so I can redirect you.\"<br><br>That last part — <em>asking AI to explain its creative choices so you can steer the next draft</em> — is a powerful prompting pattern. It turns a one-shot answer into a real back-and-forth collaboration. Try two or three rounds of feedback and watch how the lyrics get closer to what you actually meant."
+    }
   }
 }

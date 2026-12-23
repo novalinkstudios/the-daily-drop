@@ -980,6 +980,76 @@
      Key format: "YYYY-MM-DD"
      ════════════════════════════════════════════════════════════════ */
   const DROPS = {
+  "2026-12-23": {
+      intro: "Wednesday's three: Congress just passed the first standalone AI chip export law \u2014 unanimously. McKinsey's latest data shows companies redesigning work around AI capture twice the enterprise value. And IBM's 2027 outlook says AI spending is rising fast, but foundations will decide who wins. Tonight's homework: let AI help you write a few song lyrics about something only you would write about.",
+      trends: [
+        {
+          title: "Congress just passed AI chip export controls unanimously \u2014 and that's a planning signal",
+          body: "The House voted <em>331\u20130</em> on Saturday to pass the Export Controls Modernization Act, sending the first standalone AI chip export law to the president's desk. The bill restricts advanced chip exports, requires location verification on chips sold abroad, and extends controls to cloud-based compute access. When both parties agree this fast on AI policy, it means compute access is now a first-order planning variable \u2014 not just a procurement detail.",
+          slants: {
+            strategy: "Factor compute access into your 2027 plans. Cloud pricing and GPU availability are now policy-dependent variables, and that changes how you model AI costs.",
+            leaders: "Use this as a prompt to ask your IT and procurement teams how exposed your AI roadmap is to chip supply shifts \u2014 before budget season closes.",
+            operations: "If your workflows depend on specific cloud GPU instances, now is the time to map your vendor's supply commitments and build contingencies.",
+            pm: "Any AI project with a hardware or cloud-compute dependency just got a new risk line to track in your project plan.",
+            admin: "Procurement documentation for AI tools and services may need a new compliance layer \u2014 staying ahead of the paperwork puts you in a strong position."
+          },
+          challenge: {
+            steps: [
+              "Open a blank document and list the AI tools and services your team uses today \u2014 anything cloud-based counts.",
+              "Next to each one, note whether it runs on cloud infrastructure, on-premise hardware, or you're not sure.",
+              "Open your company-approved AI tool and paste this prompt: <em>\"I manage a team that uses these AI-powered tools: [your list]. What three questions should I ask our IT or procurement team about compute supply risk heading into 2027?\"</em>",
+              "Pick the most relevant question from the response and bring it to your next planning conversation.",
+              "Share which question surprised you most in the group."
+            ]
+          }
+        },
+        {
+          title: "The 2x value gap: companies redesigning work around AI are pulling ahead",
+          body: "McKinsey's latest enterprise AI analysis makes the gap concrete: <em>organizations that redesign operations around AI are roughly twice as likely to report meaningful enterprise value</em> as those that layer AI onto existing workflows. The study also found that leaders with highly AI-fluent teams were <em>3.9 times more likely to capture that value</em>. The difference isn't which tools you buy \u2014 it's whether you rebuild the work itself.",
+          slants: {
+            strategy: "The highest-value planning question for 2027 isn't \"what AI tools do we need?\" \u2014 it's \"which processes should we redesign first?\"",
+            leaders: "Pick one team process and give that team permission to redesign it from scratch with AI as a starting assumption \u2014 the results will make the case for doing it elsewhere.",
+            operations: "Your SOPs were written before these tools existed. The ones you redesign will outperform the ones you merely automate.",
+            pm: "Process-mapping before tool selection is now the move that separates high-ROI AI projects from expensive experiments.",
+            admin: "You know where the real bottlenecks live. That operational knowledge makes you the person who can say which workflows are worth rebuilding."
+          },
+          challenge: {
+            steps: [
+              "Pick one process you own or participate in regularly \u2014 a report, a review cycle, a recurring deliverable.",
+              "In a blank document, write two headings: <em>\"How it works now\"</em> and <em>\"How it would work if AI were a team member from day one.\"</em>",
+              "Under the first heading, list the current steps (keep it to 5\u20137).",
+              "Under the second heading, rewrite those steps assuming your company-approved AI tool handles drafts, summaries, and pattern-matching \u2014 but you handle judgment, decisions, and relationships.",
+              "Compare the two versions. Where are the biggest time savings and quality improvements?",
+              "Share your before-and-after in the group."
+            ]
+          }
+        },
+        {
+          title: "AI spending is climbing for 2027 \u2014 and the winners are investing in foundations first",
+          body: "IBM's 2027 outlook, surveying <em>over 1,000 executives across 24 countries</em>, projects AI token expenditures will rise roughly 50% next year. But Forrester's budget planning research delivers the sharper point: the organizations that outperform won't be those that spend the most on AI \u2014 they'll be the ones that invest in <em>trusted data, strong governance, and organizational readiness</em> first.",
+          slants: {
+            strategy: "Your 2027 AI budget should include a line for data quality and process readiness \u2014 not just licenses and compute.",
+            leaders: "Before approving new AI spend, ask your team: do we have the data infrastructure and readiness to get value from what we already have?",
+            operations: "Clean, well-structured data is the unglamorous work that makes every AI tool more effective. Advocate for it in budget season.",
+            pm: "Build data-readiness milestones into AI project plans the same way you build testing milestones into software projects.",
+            admin: "You're often the person who keeps data organized and accurate. That work is about to matter more than it ever has."
+          },
+          challenge: {
+            steps: [
+              "Think about one AI tool or project your team is using \u2014 or planning to use \u2014 in 2027.",
+              "Open your company-approved AI tool and try this prompt: <em>\"We're planning to use AI for [your use case]. What three foundational things \u2014 data quality, governance, or team readiness \u2014 should we have in place before we invest more in the tool itself? Be specific and practical.\"</em>",
+              "Read the response and identify one foundation that's missing or weak in your current setup.",
+              "Share that one gap \u2014 and your first step to close it \u2014 in the group."
+            ]
+          }
+        }
+      ],
+      homework: {
+        title: "Tonight, let AI help you write a few song lyrics about something only you would write about.",
+        body: "You don't need to play an instrument or carry a tune \u2014 the fun is in finding the right words. Tonight, try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+        prompt: "\"I want to write song lyrics about [something personal \u2014 a place you miss, a habit you can't break, the feeling of a specific moment]. Start by writing one verse and one chorus in a [genre] style. Then tell me what you chose and why, so I can redirect you.\"<br><br>That last part \u2014 <em>asking AI to explain its creative choices so you can steer the next draft</em> \u2014 is a powerful prompting pattern. It turns a one-shot answer into a real back-and-forth collaboration. Try two or three rounds of feedback and watch how the lyrics get closer to what you actually meant."
+      }
+    },
   "2026-12-22": {
       intro: "Tuesday's three: McKinsey's latest research says trust in leadership \u2014 not training budgets \u2014 is the strongest predictor of AI readiness. Employees are investing in AI tools at 250% the rate of last year, showing real bottom-up momentum. And 2026's corporate training data shows a sharp turn toward critical thinking and AI strategy. Tonight's homework: let AI help you capture a family story before it fades.",
       trends: [
