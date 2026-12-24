@@ -13757,5 +13757,76 @@
       "body": "You don't need to play an instrument or carry a tune — the fun is in finding the right words. Tonight, try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
       "prompt": "\"I want to write song lyrics about [something personal — a place you miss, a habit you can't break, the feeling of a specific moment]. Start by writing one verse and one chorus in a [genre] style. Then tell me what you chose and why, so I can redirect you.\"<br><br>That last part — <em>asking AI to explain its creative choices so you can steer the next draft</em> — is a powerful prompting pattern. It turns a one-shot answer into a real back-and-forth collaboration. Try two or three rounds of feedback and watch how the lyrics get closer to what you actually meant."
     }
+  },
+  "2026-12-24": {
+    "intro": "Thursday's three: a new survey finds most workers already use AI every day — now organizations can build on that momentum. The WEF's latest data shows 89 million new jobs ahead, and many build on skills your team already has. And new research confirms what the best leaders already practice: confidence is the multiplier that makes AI skills stick. Tonight's homework: let AI build you a reading list you'll actually finish.",
+    "trends": [
+      {
+        "title": "Individual AI adoption is thriving — now organizations can build on that momentum",
+        "source_url": "https://www.einpresswire.com/article/964461164/enhans-report-finds-a-gap-between-individual-and-organizational-ai-adoption",
+        "body": "A new enterprise AI survey finds that <em>85.6% of professionals now use AI daily or for nearly every task</em>. The enthusiasm is real — and it's a foundation organizations can build on. The next step is closing what the report calls the \"Enterprise Context Gap\": making processes, decision criteria, and institutional knowledge <em>available for AI to work with</em>, so individual momentum becomes organizational capability.",
+        "slants": {
+          "strategy": "Your strategic frameworks and planning templates are organizational knowledge — making them AI-accessible is a quick win with compounding returns.",
+          "leaders": "Your team is already using AI on their own. Your move is to make it official: document the workflows, share the context, and turn individual experiments into team capability.",
+          "operations": "Every SOP and process doc you maintain is exactly the kind of institutional context AI needs. You're sitting on the bridge between individual use and organizational adoption.",
+          "pm": "Your project templates, risk registers, and lessons-learned docs are exactly the structured knowledge AI works best with. Connect them and your planning gets sharper overnight.",
+          "admin": "You know where every process lives and who owns it. That knowledge is what turns informal AI use into something the whole team can build on."
+        },
+        "challenge": {
+          "steps": [
+            "Pick one recurring process you own — a report, a review, a planning cycle.",
+            "Open a blank doc and write down: what inputs it needs, what decisions get made, and what the output looks like.",
+            "Open your company-approved AI tool and paste what you wrote, then add: <em>\"Based on this process description, what additional context would you need to help me do this faster and better? List your top 5 questions.\"</em>",
+            "Review the AI's questions — each one reveals institutional knowledge that isn't documented yet.",
+            "Share your favorite question in the group and what it made you realize."
+          ]
+        }
+      },
+      {
+        "title": "89 million new jobs by 2032 — and many build on skills your team already has",
+        "source_url": "https://me.peoplemattersglobal.com/blog/ai-and-emerging-tech/same-ai-different-jobs-why-employers-expect-uneven-workforce-disruption-by-2032-54108",
+        "body": "The WEF's latest Future of Jobs data shows employers expect <em>89 million net new jobs by 2032</em>. Many of the fastest-growing roles — AI operations, automation oversight, data annotation — are natural neighbors to work people already do. The opportunity is real: of every 100 workers, <em>64 will benefit from training in the next five years</em>, and the adjacent skills are often closer than they look.",
+        "slants": {
+          "strategy": "Workforce planning just got a clearer map. Plot your team's current skills against the fastest-growing roles — you'll find more overlap than you expect.",
+          "leaders": "The reskilling investment pays off fast. Identify the people on your team closest to growing roles and give them a path — they'll pull others along.",
+          "operations": "Some of the fastest-growing roles — data annotation, AI operations, automation oversight — are natural extensions of ops work. You're closer to them than most.",
+          "pm": "Project managers who can orchestrate human-AI workflows are in the fastest-growing category. Your coordination skills are becoming more valuable, not less.",
+          "admin": "Administrative roles are evolving, not vanishing. The professionals who understand both systems and people are exactly who organizations need to hold things together."
+        },
+        "challenge": {
+          "steps": [
+            "Open a blank doc and list the top 5 skills you use most in your current role.",
+            "Open your company-approved AI tool and paste the list, then add: <em>\"For each of these skills, name two roles that are expected to grow in the next five years where this skill would be valuable. Keep it practical and specific.\"</em>",
+            "Review the results. Circle any role you hadn't considered before.",
+            "Share one surprise adjacency in the group — the connection you didn't expect."
+          ]
+        }
+      },
+      {
+        "title": "Confidence is the multiplier that makes AI skills stick",
+        "source_url": "https://www.forbes.com/councils/forbeshumanresourcescouncil/2026/12/23/how-hr-leaders-can-keep-employees-from-falling-behind-in-the-age-of-ai/",
+        "body": "New HR research points to a powerful lever: <em>employees in supportive, \"AI-confident\" environments are 8 times more likely to report high organizational performance</em>. EY's 2026 Work Reimagined study confirms the pattern — when people feel safe learning AI, they learn faster and apply it better. The best part: building confidence costs less than buying new tools.",
+        "slants": {
+          "strategy": "Add a \"support\" line to your AI rollout plan next to the training line. Confidence compounds faster than competence, and it costs less.",
+          "leaders": "The single most powerful thing you can do: publicly try AI, make mistakes in front of your team, and talk about what you learned. That's how confidence spreads.",
+          "operations": "When the ops team feels safe experimenting with AI, they find efficiency gains no consultant would. Create that safety and the results follow.",
+          "pm": "Add \"AI experiments\" to your next retro — including the ones that didn't work. When teams talk openly about what they tried, everyone's confidence grows.",
+          "admin": "You don't need to be an AI expert. You need a manager who says \"try it and tell me what happens\" — and if that hasn't happened yet, you can be the one who starts the conversation."
+        },
+        "challenge": {
+          "steps": [
+            "Think of one task you've wanted to try with AI but haven't — something where you weren't sure it would work or worried about looking foolish.",
+            "Open your company-approved AI tool and type: <em>\"I want to try using you for [describe the task], but I'm not sure where to start. Walk me through it step by step, and tell me where I might need to double-check the output.\"</em>",
+            "Follow the first two steps the AI suggests. Notice how it feels — not whether it's perfect, but whether it's less intimidating than you expected.",
+            "Share what you tried in the group. The stories that didn't go perfectly are the ones that help everyone else feel safe enough to start."
+          ]
+        }
+      }
+    ],
+    "homework": {
+      "title": "Tonight, let AI build you a reading list you'll actually finish.",
+      "body": "Most reading lists fail because they're someone else's picks, not yours. Tonight, open your free AI tool of choice (ChatGPT, Claude, Gemini, or Perplexity) and try this:",
+      "prompt": "\"I want to read more in 2027, but I usually abandon books halfway. Before you recommend anything, ask me 5 questions about what I actually enjoy reading, how much time I have, and what I'm hoping to get out of it. Then give me a list of 5 books ranked by how likely I am to finish them, with a one-sentence reason for each.\"<br><br>The technique here — <em>making AI interview you before it answers</em> — produces dramatically better recommendations than a generic \"best books\" search. Try it on anything personal: workout plans, recipes, travel destinations."
+    }
   }
 }
