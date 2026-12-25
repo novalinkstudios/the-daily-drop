@@ -13828,5 +13828,78 @@
       "body": "Most reading lists fail because they're someone else's picks, not yours. Tonight, open your free AI tool of choice (ChatGPT, Claude, Gemini, or Perplexity) and try this:",
       "prompt": "\"I want to read more in 2027, but I usually abandon books halfway. Before you recommend anything, ask me 5 questions about what I actually enjoy reading, how much time I have, and what I'm hoping to get out of it. Then give me a list of 5 books ranked by how likely I am to finish them, with a one-sentence reason for each.\"<br><br>The technique here — <em>making AI interview you before it answers</em> — produces dramatically better recommendations than a generic \"best books\" search. Try it on anything personal: workout plans, recipes, travel destinations."
     }
+  },
+  "2026-12-25": {
+    "intro": "Friday's three: AI use at work has quietly crossed the halfway mark — but training hasn't caught up. A 3,000% surge in AI-powered attacks this month is revealing exactly which defenses need attention. And a look inside Anthropic shows why verification is becoming the most valuable AI skill in the room. Tonight's homework: a year-end reflection where AI asks the right questions.",
+    "trends": [
+      {
+        "title": "AI use crossed the halfway mark — now comes the harder work",
+        "source_url": "https://hiringlab.indeed.com/2026/12/22/ai-use-is-spreading-so-are-expectations-and-concerns",
+        "body": "Indeed Hiring Lab's latest study across eight countries found that <em>53% of employed workers now use AI at work at least a few times a month — up from 44% a year ago</em>. But more than half of those users say they still haven't received enough training. Adoption isn't the bottleneck anymore. Readiness is.",
+        "slants": {
+          "strategy": "The 2027 planning question isn't 'are people using AI?' — it's 'are they using it well enough to trust the output?'",
+          "leaders": "Your team is already experimenting. The highest-return move right now is structured enablement, not another adoption push.",
+          "operations": "53% usage with inconsistent training means inconsistent outputs flowing into your processes. Quality starts upstream.",
+          "pm": "If more than half your project team uses AI without formal guidance, your risk register just got a new line item.",
+          "admin": "You're probably already one of the 53%. The fact that you taught yourself is a strength — now ask for the formal support to go deeper."
+        },
+        "challenge": {
+          "steps": [
+            "Open a blank note or document.",
+            "List 3 tasks you've used AI for in the past month — be specific (e.g., 'drafted a meeting recap,' 'summarized a long email thread').",
+            "Next to each, write one honest uncertainty: <em>\"Am I prompting this well enough? Am I checking the output carefully enough? Could this be faster?\"</em>",
+            "Pick the task with the biggest uncertainty and ask your company-approved AI tool: <em>\"I use you to [task]. What's one thing I might be doing inefficiently, and how would you suggest I improve my approach?\"</em>",
+            "Share your biggest takeaway in the group."
+          ]
+        }
+      },
+      {
+        "title": "AI-powered attacks surged 3,000% this month — and they're pointing to fixable blind spots",
+        "source_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+        "body": "Cloudflare reported this week that calls to its emergency response unit are <em>up 3,000% since December 1</em>. The driver: autonomous AI agents cycling through exploit sequences and targeting the systems most organizations forget about — staging environments, dev previews, and forgotten APIs. The good news: these are known, fixable blind spots once they're on your radar.",
+        "slants": {
+          "strategy": "Your security planning now needs to cover the full surface area — including the non-production environments that rarely make it into risk reviews.",
+          "leaders": "If your team hasn't reviewed the security posture of non-production environments recently, that's a strong question to bring into January planning.",
+          "operations": "Staging, dev, and QA environments just became front-line security surfaces. If they touch production data, they need production-grade protection.",
+          "pm": "Every new project spins up environments. Add 'security review of non-production assets' to your project closeout checklist.",
+          "admin": "If you manage access credentials or shared logins, this is a good moment to verify that nothing is still using default passwords or outdated tokens."
+        },
+        "challenge": {
+          "steps": [
+            "Think of one system, tool, or environment your team uses that probably doesn't get the same security attention as production.",
+            "Open your company-approved AI tool and try this prompt: <em>\"I work with [describe the system — e.g., a staging environment, a shared dashboard, a team wiki]. What are the most common security blind spots for systems like this, and what's one quick check I can do this week?\"</em>",
+            "Review the response and pick one action that's doable in under 15 minutes.",
+            "Do it — or flag it for the right person on your team.",
+            "Share in the group: what blind spot surprised you most?"
+          ]
+        }
+      },
+      {
+        "title": "Trust-but-verify is becoming the most valuable AI skill in the room",
+        "source_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+        "body": "A TechCrunch report on Anthropic's internal operations shows something worth noting: even inside the company that builds Claude, <em>the most critical work is done by humans deciding what to trust</em>. Independent evaluator METR found that automated monitoring caught 15% of simulated agent issues — a baseline that shows exactly where human judgment adds irreplaceable value.",
+        "slants": {
+          "strategy": "If the team building the agents can't fully automate oversight yet, your verification playbook for AI-generated work is a strategic asset, not overhead.",
+          "leaders": "The teams that build strong verification habits now will be the ones you trust with higher-stakes AI work next year.",
+          "operations": "Every AI-assisted process benefits from a human checkpoint — not because AI is unreliable, but because catching the edge cases is where real value lives.",
+          "pm": "Build verification steps into project workflows now, while stakes are manageable. It's easier to learn the habit on routine work than on something critical.",
+          "admin": "Your eye for detail is exactly what matters most when AI output needs a human check. That's not busywork — it's quality assurance."
+        },
+        "challenge": {
+          "steps": [
+            "Pick something AI helped you create recently — a draft, a summary, an analysis, or even a simple email.",
+            "Open your company-approved AI tool and use this prompt: <em>\"I'm going to show you something you helped me write. Play devil's advocate: tell me what's wrong, what's missing, and what a skeptical reader would question.\"</em>",
+            "Paste the work and read the critique carefully.",
+            "Identify one thing the critique surfaced that you would have missed on your own.",
+            "Share in the group: what did you learn about how you review AI output?"
+          ]
+        }
+      }
+    ],
+    "homework": {
+      "title": "It's the end of the year. Let AI help you look back before you look forward.",
+      "body": "Grab your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity) and give yourself 10 quiet minutes tonight.",
+      "prompt": "\"I want to do a personal year-in-review for 2026. Don't ask me to list accomplishments — instead, ask me five specific questions, one at a time, that help me notice what I actually learned, what I let go of, and what I want to carry into 2027. Wait for my answer to each question before asking the next one.\"<br><br>That format — <em>one question at a time, wait for my answer</em> — turns AI into a thinking partner instead of a list generator. You'll be surprised what surfaces."
+    }
   }
 }
