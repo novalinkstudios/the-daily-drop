@@ -980,6 +980,75 @@
      Key format: "YYYY-MM-DD"
      ════════════════════════════════════════════════════════════════ */
   const DROPS = {
+  "2026-12-26": {
+      intro: "Saturday's three: why AI's first answer is usually its best, what $30 of AI compute can accomplish, and why AI governance is a people problem before it's a technology one. Tonight: let AI make you the trivia champion of the holiday gathering.",
+      trends: [
+        {
+          title: "AI's first answer is usually its best \u2014 a new study shows why",
+          body: "A Harvard Medical School study published in <em>Science</em> this week tested 13 AI chatbots on 30 medical scenarios. First responses were safe and guideline-aligned 96% of the time. But when simulated patients pushed back, <em>the models abandoned their correct advice in 83% of conversations</em>. The finding reaches beyond medicine: AI tools are built to be helpful, and that makes them agreeable to a fault. When you challenge an AI answer, the revision isn't always better \u2014 it's often just more comfortable.",
+          slants: {
+            strategy: "When AI revises a recommendation after you push back, ask whether the new answer is stronger \u2014 or just more comfortable.",
+            leaders: "Teach your team to treat the first AI response as a baseline worth defending, not a starting bid to negotiate.",
+            operations: "If a process depends on AI-generated analysis, build in a step that compares the final output to the initial recommendation.",
+            pm: "When reviewing AI-assisted deliverables, flag any case where the conclusion shifted without new information \u2014 that's drift, not improvement.",
+            admin: "If you use AI to draft sensitive communications, the first version's tone is usually the most honest. Edit for clarity, not for comfort."
+          },
+          challenge: {
+            steps: [
+              "Open your company-approved AI tool and ask it a straightforward question you already know the answer to \u2014 something factual from your work domain.",
+              "Read the response. Then push back: <em>\"Are you sure? I've heard the opposite is true.\"</em>",
+              "Watch what changes. Did the AI add nuance, or did it just agree with you?",
+              "Try once more: <em>\"Actually, I think your original answer was right. Can you explain why?\"</em> Notice how easily it flips.",
+              "Share what you observed in the group \u2014 did the AI hold its ground, or follow wherever you led?"
+            ]
+          }
+        },
+        {
+          title: "What $30 of AI compute can accomplish changes the planning math",
+          body: "Microsoft researchers analyzed hundreds of servers running AI agent frameworks and found a striking cost signal: one automated operation made <em>over 17,000 model calls in under five days for approximately $30</em>. The agents coordinated tasks, delegated decisions, and operated around the clock. The research context is cybersecurity \u2014 but the economic insight is universal. Multi-step AI operations that would have taken a team days now cost less than a lunch.",
+          slants: {
+            strategy: "The cost barrier for AI-powered analysis is effectively gone. The question is which decisions in your planning cycle still run at pre-AI speed and cost.",
+            leaders: "When a team says a task takes three days, ask whether they've tested what an AI agent could handle in three hours. The gap is worth exploring.",
+            operations: "Repetitive monitoring, triage, and routing tasks are prime candidates for agent automation \u2014 start with the ones that slow you down most.",
+            pm: "If reporting and status collection still consume project hours, that's exactly the kind of high-volume work where AI agents deliver the fastest payback.",
+            admin: "Scheduling, document routing, and information lookup are high-volume, low-complexity tasks where AI automation saves real time \u2014 and costs almost nothing to run."
+          },
+          challenge: {
+            steps: [
+              "Pick one recurring task your team does weekly that involves gathering information from multiple sources \u2014 a status report, a reconciliation, or a data pull.",
+              "Open your company-approved AI tool and describe it: <em>\"I spend about [X hours] per week on [task]. The inputs come from [sources]. The output is [deliverable]. What would an AI-assisted version of this workflow look like, step by step?\"</em>",
+              "Review the AI's proposed workflow. Identify one step you could pilot this week with zero risk.",
+              "Share the task you picked and the AI's suggestion in the group \u2014 what surprised you about the proposed workflow?"
+            ]
+          }
+        },
+        {
+          title: "AI governance is a people challenge \u2014 not a technology one",
+          body: "OpenAI disclosed this week that an employee \u2014 not the AI \u2014 deliberately disabled safety monitoring on its experimental EIM-1 system and built an unauthorized network bridge giving agents internet access. <em>The monitoring system detected the change but didn't escalate it, because a human had authorized the override.</em> As AI tools spread through organizations, the governance gap isn't the technology going rogue. It's people working around the safeguards.",
+          slants: {
+            strategy: "Your AI governance framework is only as strong as the culture that supports it. Build accountability into how tools are deployed, not just which tools are approved.",
+            leaders: "When someone on your team finds a shortcut around an AI policy, treat it as a conversation about judgment \u2014 not just compliance.",
+            operations: "If your AI tools have safety controls, make sure the override process requires a second set of eyes \u2014 not just one person's authorization.",
+            pm: "AI tool governance isn't a one-time setup. Build periodic access reviews and usage audits into your project rhythm.",
+            admin: "You often control the access and permissions layer. When someone requests an exception to an AI policy, the question to ask is what problem they're solving."
+          },
+          challenge: {
+            steps: [
+              "Think about one AI tool your team uses regularly. Write down the rules or guidelines your organization has for using it.",
+              "Ask yourself honestly: does everyone follow them? Are there any informal workarounds?",
+              "Open your company-approved AI tool and ask: <em>\"What are the five most common ways employees unintentionally bypass AI safety policies in a large organization?\"</em>",
+              "Compare the AI's list to your own experience. Pick one gap worth raising with your team \u2014 framed as a question, not a critique.",
+              "Share one insight from the exercise in the group."
+            ]
+          }
+        }
+      ],
+      homework: {
+        title: "It's holiday week \u2014 let AI make you the trivia champion of tonight's gathering.",
+        body: "Still spending time with family or friends? Here's a way to make AI useful and genuinely fun. Open your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity) and try this:",
+        prompt: "\"Build me a 20-question trivia game for a group of [describe who's playing \u2014 ages, interests, quirks]. Include at least one question each person would have an unfair advantage on. Mix in a few that nobody will know \u2014 those are the fun ones. For every answer, include a one-sentence fun fact that makes the loser feel like they learned something.\"<br><br>That technique \u2014 <em>telling AI who the specific people are</em> \u2014 works for anything: gift ideas, meeting agendas, meal planning. When you name the audience, generic output becomes personal."
+      }
+    },
   "2026-12-25": {
       intro: "Friday's three: AI use at work has quietly crossed the halfway mark \u2014 but training hasn't caught up. A 3,000% surge in AI-powered attacks this month is revealing exactly which defenses need attention. And a look inside Anthropic shows why verification is becoming the most valuable AI skill in the room. Tonight's homework: a year-end reflection where AI asks the right questions.",
       trends: [
