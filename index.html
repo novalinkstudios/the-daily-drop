@@ -980,6 +980,74 @@
      Key format: "YYYY-MM-DD"
      ════════════════════════════════════════════════════════════════ */
   const DROPS = {
+  "2026-12-27": {
+      intro: "Sunday's three: why AI features are leaving the free tier, where AI's safety talent is heading, and why your team's biggest AI concern just changed for the better. Tonight: let AI help you audit your subscriptions before the new year.",
+      trends: [
+        {
+          title: "AI-assisted work is now a line item \u2014 and that's how you know it's real",
+          body: "Microsoft now requires a <em>$9.99/month Microsoft 365 subscription</em> for AI writing tools in Notepad and image generation in Paint on Windows 11. The basic apps stay free, but the AI features are paywalled. It's a small move from one vendor \u2014 but it marks a broader pattern: AI features that started as free experiments across the industry are becoming paid essentials. When tools start charging, it means the work has become dependent on them.",
+          slants: {
+            strategy: "Map which AI features your teams rely on that are currently free \u2014 and budget for the moment they aren't.",
+            leaders: "Audit which AI tools your team actually uses daily, so you can fund the ones that matter before access changes.",
+            operations: "Free-tier AI tools embedded in daily workflows become operational risks when they move to paid tiers without warning.",
+            pm: "If your project timelines assume free AI tools, build a line item for them now \u2014 pricing changes don't wait for quarterly planning.",
+            admin: "You're often the first to notice when a tool changes. Flag pricing shifts early so your team isn't caught off guard."
+          },
+          challenge: {
+            steps: [
+              "Open your company-approved AI tool and paste this prompt: <em>\"List five common ways organizations get surprised by software pricing changes. For each one, suggest a one-sentence question I could ask my IT or procurement team to get ahead of it.\"</em>",
+              "Read the list and pick the one question most relevant to your team's current AI tool stack.",
+              "Send that question to your IT contact or procurement lead this week.",
+              "Share which question you picked in the group \u2014 and whether the answer surprised you."
+            ]
+          }
+        },
+        {
+          title: "AI's safety experts are building a governance ecosystem outside the labs",
+          body: "TechCrunch's year-end count: <em>at least 16 safety researchers and engineers left OpenAI, Anthropic, and Google DeepMind in 2026</em> \u2014 a trend the article calls \"pace-quitting.\" Most didn't leave the field. They moved to independent safety organizations, policy roles, and research nonprofits. The result: a growing ecosystem of AI governance expertise that exists outside any single vendor, which is good news for every organization trying to adopt AI responsibly.",
+          slants: {
+            strategy: "Independent AI governance expertise is maturing. That's a resource you can draw on when evaluating vendors and setting internal standards.",
+            leaders: "Your team doesn't need to understand AI safety research \u2014 but they need a clear answer to one question: what happens when our AI tool gets something wrong?",
+            operations: "Every AI workflow depends on models that update without notice. Build review checkpoints into your processes, not just rollout plans.",
+            pm: "Add a standing risk item to your AI project plans: model behavior change. It's not hypothetical \u2014 it's a known variable.",
+            admin: "If an AI tool you use daily starts giving different results, you're in the best position to notice first. That awareness has real value."
+          },
+          challenge: {
+            steps: [
+              "Think of one AI-assisted process your team uses regularly \u2014 a drafting tool, a summary tool, a data classifier.",
+              "Open your company-approved AI tool and paste this prompt: <em>\"I manage a team that uses AI for [describe the task]. What are three specific things that could go wrong with the AI output, and what's one practical check we could add for each?\"</em>",
+              "Pick the one check that would be easiest to implement this month.",
+              "Share your pick in the group \u2014 what's the one practical safeguard you'd add first?"
+            ]
+          }
+        },
+        {
+          title: "Your team's AI worry just shifted \u2014 from replacement to accountability",
+          body: "Axios reports a sharp turn in how workers talk about AI. Discussion of <em>AI replacing jobs fell 47% from Q2 to Q3 2026</em>, while conversation about <em>accountability for AI agent mistakes rose 41%</em>. The fear isn't \"will AI take my job\" anymore \u2014 it's \"who gets blamed when the AI gets it wrong?\" Workers are willing to try AI. They just need clear ownership rules first.",
+          slants: {
+            strategy: "The adoption bottleneck moved from fear to trust. Clear accountability frameworks are now the unlock.",
+            leaders: "Your team is ready to use AI \u2014 they need you to answer one question clearly: who owns the output?",
+            operations: "Define which human reviews which AI output before it leaves your team. That one decision removes most of the hesitation.",
+            pm: "Add an \"AI output owner\" field to your project responsibility matrix. It resolves more confusion than any new tool will.",
+            admin: "You already own quality in your workflows. Making that ownership explicit when AI is involved is a natural extension of what you do."
+          },
+          challenge: {
+            steps: [
+              "Pick one task your team currently uses AI for \u2014 or is considering using AI for.",
+              "Draw three columns on a piece of paper or in a document: <em>\"What AI produces\"</em>, <em>\"Who reviews it\"</em>, and <em>\"Who's accountable if it's wrong.\"</em>",
+              "Fill in the row honestly. If the review or accountability columns are blank, you've found the gap that's slowing adoption.",
+              "Open your company-approved AI tool and try this: <em>\"I'm creating an accountability framework for AI-assisted work. For [describe the task], suggest a simple review step that takes under 5 minutes and catches the most common AI errors.\"</em>",
+              "Share your one-row accountability table in the group \u2014 especially if you found a gap."
+            ]
+          }
+        }
+      ],
+      homework: {
+        title: "It's the last Sunday of the year. Let AI help you see what you're actually paying for.",
+        body: "Before January hits, give your subscriptions a 10-minute audit. Open your free AI tool of choice (ChatGPT, Claude, Gemini, or Perplexity) and try this:",
+        prompt: "\"Here are my current monthly subscriptions: [list them from memory or your bank statement \u2014 just service names and rough prices, no account numbers]. Organize them into a table with four columns: service name, monthly cost, how often I actually use it (daily / weekly / rarely / never), and your recommendation (keep / downgrade / cancel). Then tell me my total monthly spend and what I'd save if I followed your recommendations.\"<br><br>That structured table request \u2014 <em>asking AI to organize messy information into clear columns</em> \u2014 works for any comparison or decision. It's one of the most practical prompting habits you can build."
+      }
+    },
   "2026-12-26": {
       intro: "Saturday's three: why AI's first answer is usually its best, what $30 of AI compute can accomplish, and why AI governance is a people problem before it's a technology one. Tonight: let AI make you the trivia champion of the holiday gathering.",
       trends: [
