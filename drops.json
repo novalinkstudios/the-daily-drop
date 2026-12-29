@@ -14114,5 +14114,76 @@
       "body": "Open your free AI tool of choice (ChatGPT, Claude, Gemini, or Perplexity) and try this:",
       "prompt": "\"I want to create a personal time capsule to open on December 28, 2027. Give me five categories to reflect on — like accomplishments, worries, hopes, predictions, and something I want to remember about right now — then help me write one or two sentences for each.\"<br><br>That approach — <em>give me categories first, then help me fill each one</em> — teaches AI to scaffold your thinking instead of doing all the work for you."
     }
+  },
+  "2026-12-29": {
+    "intro": "Three things to carry into the new year — and one to try at home tonight.",
+    "trends": [
+      {
+        "title": "AI planning is going autonomous — and a €3 billion bet just raised the bar",
+        "source_url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+        "body": "SAP entered exclusive talks to acquire Pigment, a Paris-based AI-native planning platform, for approximately €3 billion — its biggest deal since Qualtrics. Pigment's engine runs <em>thousands of concurrent AI agents on a single governed business model</em>, building forecasts, detecting anomalies, and generating reports from live data. The shift: planning tools are moving from 'AI helps you plan' to 'AI plans, you review.'",
+        "slants": {
+          "strategy": "If your planning process still starts with a blank spreadsheet, the distance between you and an AI-native competitor just got measurably wider.",
+          "leaders": "This is the moment to ask your planning teams what they'd redesign if the tool could build the first draft of every forecast automatically.",
+          "operations": "Autonomous planning means your operational data feeds need to be clean, connected, and current — the AI can't plan around what it can't see.",
+          "pm": "When the planning cycle compresses from weeks to hours, project timelines get reset. Start designing for faster decision loops now.",
+          "admin": "You're often the person who keeps planning data organized and accessible. That role becomes more critical, not less, when AI agents depend on it."
+        },
+        "challenge": {
+          "steps": [
+            "Pick one planning process you're involved in — a quarterly forecast, a resource allocation, or a budget cycle.",
+            "Open your company-approved AI tool and type: <em>\"Describe the ideal version of a [your process] where AI agents handle the data gathering, first-draft modeling, and anomaly detection. What does the human role become?\"</em>",
+            "Read the response and identify one part of your current process that could realistically shift to AI in the next year.",
+            "Share that one insight in the group — what part of your planning work could AI handle first?"
+          ]
+        }
+      },
+      {
+        "title": "The 2027 edge isn't using AI — it's proving AI works",
+        "source_url": "https://www.hcltech.com/en-us/trends-and-insights/enterprise-ai-trends-and-predictions",
+        "body": "HCLSoftware's Technology Trends 2027 study surveyed enterprises globally and found a striking gap: <em>82% have AI running in production, but only 18% can demonstrate finance-validated returns</em> on more than a quarter of their AI initiatives. The question for 2027 isn't whether your organization uses AI. It's whether anyone can point to the numbers that prove it's working.",
+        "slants": {
+          "strategy": "Every AI initiative on your roadmap should have a measurable outcome attached before it launches — not after someone asks.",
+          "leaders": "Ask your teams one question this quarter: for each AI tool we use, what specifically improved and by how much? The answers will shape your 2027 priorities.",
+          "operations": "Start tracking before-and-after metrics on your AI workflows — that data is what justifies expanding them.",
+          "pm": "Build a simple value-tracking step into every AI-assisted project — time saved, errors caught, decisions accelerated. That evidence is your expansion case.",
+          "admin": "You see the day-to-day impact of tools more clearly than anyone. If an AI tool saves you two hours a week, that's exactly the kind of data leadership needs to hear."
+        },
+        "challenge": {
+          "steps": [
+            "Think of one AI tool or feature you use at work — a drafting assistant, a data summarizer, a scheduling tool.",
+            "Open a note and write three things: <em>what you use it for, how often, and what you'd have to do without it</em>.",
+            "Now estimate the time it saves you per week. Be honest — even 30 minutes counts.",
+            "Open your company-approved AI tool and ask: <em>\"Help me write a two-sentence summary of this AI tool's value for my manager: I use [tool] for [task], [frequency]. It saves me approximately [time] per week by [specific benefit].\"</em>",
+            "Share your summary in the group — and whether writing it changed how you think about the tool's value."
+          ]
+        }
+      },
+      {
+        "title": "Managing AI agents is becoming everyone's next skill — and the learning curve is shorter than you think",
+        "source_url": "https://www.cornerstoneondemand.com/resources/article/ai-workforce-predictions/",
+        "body": "Cornerstone's 2027 Predictions Report makes a clear forecast: <em>by the end of 2027, most employees will have AI agents handling part of their daily work</em>. The catch — very few workers have ever been trained to delegate, supervise, or evaluate non-human output. The AI race, Cornerstone argues, is a people-readiness race. The organizations that invest in teaching people how to manage agents will outpace the ones that just buy better tools.",
+        "slants": {
+          "strategy": "Your 2027 strategy should include a line item for agent-management training — not just agent-deployment budget.",
+          "leaders": "Start modeling what managing an AI agent looks like on your team now, before it becomes everyone's job at once.",
+          "operations": "The next ops skill isn't writing better prompts — it's reviewing AI output, catching errors, and knowing when to override. That's judgment, and you already have it.",
+          "pm": "Add an agent-readiness training phase to any project plan that includes AI agents. The teams that practice first will ramp up fastest.",
+          "admin": "You already manage complex workflows and coordinate across teams. Those same skills — delegation, follow-up, quality checks — are exactly what agent management requires."
+        },
+        "challenge": {
+          "steps": [
+            "Think about your average workday. List three tasks that are repetitive enough for an AI agent to handle — even partially.",
+            "For each task, ask yourself: <em>\"Would I know if the AI got this wrong?\"</em>",
+            "If the answer is 'not immediately' for any of them, write down what you'd need to learn to review AI output confidently for that task.",
+            "Share your three tasks and your honest assessment in the group — where are you most ready, and where would you want support?"
+          ]
+        }
+      }
+    ],
+    "homework": {
+      "title": "The year's almost over. Tonight, let AI help you do a quick financial check-in before 2027 arrives.",
+      "body": "No spreadsheets required. Open your free AI tool of choice (ChatGPT, Claude, Gemini, or Perplexity) and try this:",
+      "prompt": "\"I want to do a quick end-of-year financial check-in. Ask me five simple questions about my spending, saving, and financial goals this year — then summarize the pattern you see and suggest one specific thing I could do differently in January.\"<br><br>That technique — <em>asking AI to summarize the pattern it sees in your answers</em> — turns a conversation into an insight. It works for budgets, habits, goals, or any reflection where the trends matter more than the individual data points."
+    }
   }
 }
