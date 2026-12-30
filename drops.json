@@ -14185,5 +14185,75 @@
       "body": "No spreadsheets required. Open your free AI tool of choice (ChatGPT, Claude, Gemini, or Perplexity) and try this:",
       "prompt": "\"I want to do a quick end-of-year financial check-in. Ask me five simple questions about my spending, saving, and financial goals this year — then summarize the pattern you see and suggest one specific thing I could do differently in January.\"<br><br>That technique — <em>asking AI to summarize the pattern it sees in your answers</em> — turns a conversation into an insight. It works for budgets, habits, goals, or any reflection where the trends matter more than the individual data points."
     }
+  },
+  "2026-12-30": {
+    "intro": "The year ends in two days — but the shifts happening now will shape the first quarter of your 2027.",
+    "trends": [
+      {
+        "title": "States just wrote the AI playbook for workplace decisions",
+        "source_url": "https://news.bloomberglaw.com/daily-labor-report/new-year-brings-state-laws-aimed-to-keep-workplace-ai-in-check",
+        "body": "Starting January 1, California and Colorado will require employers to disclose when AI is used in workplace decisions and to keep a human in the loop. Bloomberg Law reports that <em>states are now leading on AI workplace regulation</em> in the absence of a federal law — with requirements ranging from California's automated decision-making disclosures under CCPA to Colorado's revised algorithmic bias rules under SB 189.",
+        "slants": {
+          "strategy": "Map which of your team's processes use AI-informed decisions — the disclosure requirements may apply more broadly than you expect.",
+          "leaders": "Use this as the reason to formalize your team's AI usage guidelines now, before compliance becomes reactive.",
+          "operations": "Audit your automated workflows for any that influence staffing, scheduling, or performance evaluations.",
+          "pm": "Add a human-review checkpoint to any project workflow where AI outputs feed directly into decisions about people.",
+          "admin": "If you manage hiring paperwork or performance tracking systems, ask whether the tools you use have AI components — and document the answer."
+        },
+        "challenge": {
+          "steps": [
+            "Pick one process you're involved in that could use AI to make or inform a decision about people — hiring screens, performance reviews, scheduling, or task assignments.",
+            "Open your company-approved AI tool and paste this prompt: <em>\"I manage a [process name] workflow. List the top 5 questions a regulator would ask about how AI is used in this process, and what documentation I'd need to answer them.\"</em>",
+            "Review the list and identify which questions you can answer today — and which ones you can't.",
+            "Share your biggest gap in the group: what's the one question you couldn't answer?"
+          ]
+        }
+      },
+      {
+        "title": "Cheaper AI means more teams get to experiment",
+        "source_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+        "body": "TechCrunch reports that per-token AI costs continue to fall sharply heading into 2027, even as <em>total enterprise AI spending is projected to rise 54% next year</em> according to Gartner. The gap tells the real story: AI is cheaper per use, but organizations are consuming so much more of it that overall budgets keep climbing. For individual teams, though, the barrier to running a first experiment has never been lower.",
+        "slants": {
+          "strategy": "Falling per-unit costs mean your team can test AI on lower-stakes problems first — build the evidence before asking for a bigger budget.",
+          "leaders": "Give every team a small AI experimentation budget for Q1 — the cost of a failed experiment is now lower than the cost of not trying.",
+          "operations": "The economics now favor automating repetitive analysis tasks that weren't worth the investment a year ago.",
+          "pm": "Revisit project scopes that were shelved because AI costs were too high — the math may have changed.",
+          "admin": "Free-tier and low-cost AI tools can now handle tasks like document summarization and scheduling analysis that used to require expensive platforms."
+        },
+        "challenge": {
+          "steps": [
+            "Think of one recurring task on your team that feels tedious but hasn't been worth automating — the kind of thing people just put up with.",
+            "Open your company-approved AI tool and try this prompt: <em>\"I spend about [X] hours per [week/month] on [task description]. Walk me through three ways AI could reduce that time, ranked from simplest to most effective.\"</em>",
+            "Pick the simplest option and estimate: what would it save over a quarter?",
+            "Share your before-and-after estimate in the group — even rough numbers help others see what's possible."
+          ]
+        }
+      },
+      {
+        "title": "2027 is the year AI moves from proof to production",
+        "source_url": "https://www.rbccm.com/en/insights/2026/12/seven-tech-trends-that-will-shape-2027",
+        "body": "RBC Capital Markets' 2027 outlook identifies the year ahead as the moment enterprise AI moves from pilot-stage proof to organization-wide scaling. The pattern matches what analysts found throughout 2026: <em>44% of organizations are now scaling AI across the enterprise, up from 38% a year ago</em>. But the biggest obstacle isn't the technology — it's getting governance, security, and workflows aligned so AI can run reliably in production.",
+        "slants": {
+          "strategy": "If your team ran a successful pilot in 2026, your Q1 priority is a scaling plan — not another pilot.",
+          "leaders": "The bottleneck is now organizational, not technical — invest in the governance and change management that lets AI scale safely.",
+          "operations": "Standardize your AI-assisted workflows so they're repeatable — what works for one team should be transferable to the next.",
+          "pm": "Build AI rollout into your 2027 project plans as an infrastructure item, not a one-off experiment.",
+          "admin": "You're often the person who knows how processes actually work across teams — that knowledge is essential for scaling AI beyond a single department."
+        },
+        "challenge": {
+          "steps": [
+            "Think about your team's AI usage right now. Is it in pilot mode (a few people trying things) or scaled (embedded in how the team works every day)?",
+            "Open your company-approved AI tool and try this prompt: <em>\"My team is currently at [pilot/early/scaling] stage with AI. Give me a 3-step plan to move to the next stage, including the biggest organizational blocker I should address first.\"</em>",
+            "Read the response and ask yourself honestly: is the blocker technical, or is it about people and process?",
+            "Share your honest assessment in the group — pilot, scaling, or somewhere in between?"
+          ]
+        }
+      }
+    ],
+    "homework": {
+      "title": "Tomorrow's the big night. Let AI help you throw together a New Year's Eve that actually feels fun.",
+      "body": "Whether it's just you and a friend or a full house, a little structure turns 'we should do something' into 'that was actually great.' Try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+      "prompt": "\"I'm planning a last-minute New Year's Eve for [number] people at [home/someone's place/a restaurant]. Our vibe is [chill/festive/cozy/go big]. Give me 3 options ranked from least effort to most effort, and for each one, include a timeline for the evening, a food-and-drink plan, and one memorable moment that makes it more than just hanging out.\"<br><br>That structure — <em>give me options ranked by a specific criterion</em> — is a prompting technique that works for any decision, not just parties."
+    }
   }
 }
