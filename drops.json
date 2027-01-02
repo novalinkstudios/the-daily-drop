@@ -14398,5 +14398,80 @@
       "body": "New year, clean slate. Instead of a vague resolution, try a specific 30-day challenge — something small, daily, and personal. Open your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity) and try this:",
       "prompt": "\"I want to start a 30-day personal challenge for January. Here's what I care about right now: [name 1–2 things — fitness, creativity, calm, learning, connection, whatever fits]. Give me 3 challenge ideas ranked by how likely I am to actually stick with them. For the top-ranked one, break it into a simple day-by-day plan for the first week.\"<br><br>That ranking technique — <em>give me options ranked by a specific criterion</em> — is one of the most practical prompting habits you can build. It works for decisions at work, at home, and everywhere in between."
     }
+  },
+  "2027-01-02": {
+    "intro": "First Saturday of the year. Three things shaping how AI meets the real world — and one prompt to redesign your mornings.",
+    "trends": [
+      {
+        "title": "Five states just started enforcing new AI workplace laws",
+        "source_url": "https://www.ciodive.com/news/5-state-ai-laws-to-watch-in-2027/886623/",
+        "body": "As of yesterday, new AI workplace regulations are enforceable in California, Colorado, and several other states. CIO Dive's roundup highlights the biggest shifts: California now requires disclosure when automated tools are used in hiring and employment decisions, and <em>bars AI systems that attempt to infer employees' emotional states</em>. Colorado's replacement AI law demands notice when AI drives high-stakes decisions. These aren't proposals — they carry real penalties, and they apply whether your company built the AI or bought it.",
+        "slants": {
+          "strategy": "Map which of your team's AI-powered workflows touch hiring, performance, or monitoring — that's where the new disclosure requirements bite first.",
+          "leaders": "Map which of your team's AI-powered workflows touch hiring, performance, or monitoring — that's where the new disclosure requirements bite first.",
+          "technical": "If you build or maintain systems that score, rank, or filter people — applicants, employees, customers — check whether your pipeline now triggers a disclosure requirement.",
+          "operations": "If your ops stack includes any automated scoring, routing, or monitoring that affects people decisions, confirm your documentation is current.",
+          "pm": "Add a regulatory-check step to any AI rollout project — knowing which state laws apply before launch saves painful rework later.",
+          "admin": "You're often the person who knows which tools are actually in use day to day — that inventory is exactly what compliance teams need right now."
+        },
+        "challenge": {
+          "steps": [
+            "Make a quick list of every AI-powered tool your team uses that touches people — hiring screens, scheduling, performance tracking, customer routing, anything.",
+            "For each tool, note whether it makes or influences a decision about a person (employee, candidate, or customer).",
+            "Open your company-approved AI tool and paste this prompt: <em>\"Here's a list of AI tools my team uses that make decisions about people: [paste your list]. For each one, tell me what kind of disclosure or notice an employer owes under California's or Colorado's new 2027 AI workplace laws. Keep it simple — one sentence per tool.\"</em>",
+            "Flag any tool where the answer surprises you and share it with your manager or HR partner.",
+            "Share one thing you learned in the group — what's the tool most teams probably aren't thinking about?"
+          ]
+        }
+      },
+      {
+        "title": "Analysts agree: 2027 is the year AI spending has to justify itself",
+        "source_url": "https://finance.yahoo.com/technology/ai/articles/ai-2027-experts-investment-banks-055250808.html",
+        "body": "Yahoo Finance's roundup of analyst forecasts for 2027 lands on a theme the whole C-suite will feel: <em>William Blair calls this a \"make-or-break year\" for AI return on investment</em>. Gartner predicts over 40% of agentic AI projects will be canceled by year's end. Forrester expects AI to claim one in every five dollars businesses spend on technology. The money isn't slowing — but the patience for pilots without payoff is.",
+        "slants": {
+          "strategy": "This is the year to connect AI initiatives to measurable business outcomes — the teams that show real numbers will win the next round of funding.",
+          "leaders": "This is the year to connect AI initiatives to measurable business outcomes — the teams that show real numbers will win the next round of funding.",
+          "technical": "Instrument your AI features to track real usage metrics — latency, accuracy, adoption rate. Hard numbers from production are what keep your project funded.",
+          "operations": "You already track process metrics — cycle time, error rates, throughput. Apply those same measures to AI-assisted workflows and the ROI story tells itself.",
+          "pm": "Building prove-it checkpoints into your project timelines gives sponsors confidence and keeps AI initiatives from drifting into permanent pilot mode.",
+          "admin": "Keep a simple log of time saved (or not saved) by the AI tools you use daily — that firsthand data is more persuasive than any vendor's slide deck."
+        },
+        "challenge": {
+          "steps": [
+            "Pick one AI tool or feature your team has been using for at least a month.",
+            "Open your company-approved AI tool and try this prompt: <em>\"Help me build a simple ROI snapshot for an AI tool my team uses. The tool is [name or describe it]. Ask me 5 quick questions about how we use it, then give me a one-page summary I could show my manager — including time saved, quality impact, and any hidden costs.\"</em>",
+            "Answer the five questions honestly, then review the summary.",
+            "Share the most surprising number from your snapshot in the group — was the ROI higher or lower than you expected?"
+          ]
+        }
+      },
+      {
+        "title": "AI literacy just became the world's most-requested workplace skill",
+        "source_url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027/3-skills-outlook",
+        "body": "The World Economic Forum's Future of Jobs Report 2027 surveyed more than 1,500 employers across 55 economies. The headline: <em>53% now rank AI literacy as their top core skill</em> — ahead of every technical specialty. And 82% expect demand for it to keep rising through 2032. But the real signal is in what else made the top ten: resilience, creative thinking, and analytical judgment. The skill isn't coding. It's knowing how to direct AI, evaluate what it gives you, and decide what to do next.",
+        "slants": {
+          "strategy": "When building your team's development plans for 2027, lead with AI judgment — the ability to evaluate output — not just tool proficiency.",
+          "leaders": "When building your team's development plans for 2027, lead with AI judgment — the ability to evaluate output — not just tool proficiency.",
+          "technical": "AI literacy for engineers means knowing when to trust model output in code reviews, data pipelines, and automated tests — and when to override it.",
+          "operations": "The most valuable ops skill in 2027 is spotting when AI output is wrong before it hits a customer or a report. That's AI literacy in action.",
+          "pm": "Adding a verify-AI-output step to your team's workflows builds the exact skill employers now rank highest — and it makes every project more reliable.",
+          "admin": "You already have sharp judgment about tone, context, and accuracy. That's the core of AI literacy — and this report confirms it's the skill employers want most."
+        },
+        "challenge": {
+          "steps": [
+            "Open a blank note or document.",
+            "Rate your own AI literacy on a scale of 1 to 5: 1 means you haven't tried AI yet, 5 means you use it daily and can spot when it's wrong.",
+            "Open your company-approved AI tool and try this prompt: <em>\"I'd rate my AI literacy at [your number] out of 5. Based on that level, give me one specific skill I could practice this week to move up one notch. Make it concrete — something I can do in 15 minutes.\"</em>",
+            "Try the suggested skill at least once this week.",
+            "Share your number and the skill AI recommended in the group — let's see where the community stands."
+          ]
+        }
+      }
+    ],
+    "homework": {
+      "title": "First Saturday of the year. Let AI help you redesign your morning routine.",
+      "body": "A new year is the natural reset point for daily habits. Before the work week starts, try this in your free tool of choice (ChatGPT, Claude, Gemini, or Perplexity):",
+      "prompt": "\"Pretend you're a time-management coach. Here's what my typical weekday morning looks like right now: [describe it honestly — wake time, scrolling, coffee, commute, whatever]. I want a morning that helps me feel [your word — calmer, more focused, more energized, less rushed]. Give me three versions: ambitious, realistic, and minimal. For each one, tell me one thing I'd gain and one thing I'd have to give up.\"<br><br>That technique — <em>pretend you're a [role]</em> — gives AI a specific perspective to work from, and the advice lands sharper because of it. Try it with any role: a coach, a financial planner, a nutritionist, a therapist."
+    }
   }
 }
